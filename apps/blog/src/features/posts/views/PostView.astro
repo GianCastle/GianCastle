@@ -5,6 +5,7 @@ import Heavy from '@giancastle/ui/components/Heavy.astro';
 import Sticker from '@giancastle/ui/components/Sticker.astro';
 import StickyLabel from '@giancastle/ui/components/StickyLabel.astro';
 import { OG_TYPE } from '@giancastle/ui/site-head';
+import { BUTTON_VARIANT, LinkButton, SIZE } from '@gco.c/foil';
 import { getImage, Image } from 'astro:assets';
 import { render } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -81,9 +82,9 @@ const pageUrl = new URL(Astro.url.pathname, Astro.site);
         <Content />
       </div>
       <p class="rule-top mx-auto mt-16 w-full max-w-[42rem] pt-6">
-        <a href={routes.home} class="label no-underline hover:text-accent">
+        <LinkButton href={routes.home} variant={BUTTON_VARIANT.outline} size={SIZE.sm}>
           ← {copy.backHome}
-        </a>
+        </LinkButton>
       </p>
     </Band>
   </article>

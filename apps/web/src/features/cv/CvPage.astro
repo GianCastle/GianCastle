@@ -2,6 +2,7 @@
 import LanguageSwitch from '@giancastle/ui/components/LanguageSwitch.astro';
 import Pill from '@giancastle/ui/components/Pill.astro';
 import type { Locale } from '@giancastle/ui/locale';
+import { BUTTON_VARIANT, LinkButton, SIZE } from '@gco.c/foil';
 import { PROFILE_CONTENT } from '@/features/profile/profile.content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { CV_PDF_PATH, PAGE, alternateFor, pagePath } from '@/routes';
@@ -20,9 +21,9 @@ const alternate = alternateFor(PAGE.cv, locale);
 
 <BaseLayout locale={locale} alternate={alternate} title={cv.labels.pageTitle} forceTheme="light">
   <div class="mx-auto flex w-full max-w-[50rem] items-center justify-between gap-4 px-6 pt-8 print:hidden">
-    <a href={pagePath(PAGE.home, locale)} class="label hover:text-accent">
+    <LinkButton href={pagePath(PAGE.home, locale)} variant={BUTTON_VARIANT.outline} size={SIZE.sm}>
       ← {cv.labels.home}
-    </a>
+    </LinkButton>
     <div class="flex items-center gap-2">
       <LanguageSwitch alternate={alternate} />
       <Pill href={CV_PDF_PATH[locale]} variant="solid" download>
