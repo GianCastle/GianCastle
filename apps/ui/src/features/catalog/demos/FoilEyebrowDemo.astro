@@ -1,0 +1,20 @@
+---
+import ColorChips from '@giancastle/ui/components/ColorChips.astro';
+import { Eyebrow } from '@gco.c/foil';
+---
+
+<div class="stack">
+  <Eyebrow>Plain eyebrow</Eyebrow>
+  <Eyebrow>
+    <ColorChips slot="marker" />
+    With the brand marker
+  </Eyebrow>
+</div>
+
+<style>
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+</style>

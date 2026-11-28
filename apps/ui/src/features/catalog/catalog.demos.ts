@@ -5,10 +5,13 @@ import FoilBadgeDemo from './demos/FoilBadgeDemo.astro';
 import FoilButtonDemo from './demos/FoilButtonDemo.astro';
 import FoilCardDemo from './demos/FoilCardDemo.astro';
 import FoilDescriptionListDemo from './demos/FoilDescriptionListDemo.astro';
+import FoilEyebrowDemo from './demos/FoilEyebrowDemo.astro';
 import FoilIconButtonDemo from './demos/FoilIconButtonDemo.astro';
 import FoilInlineListDemo from './demos/FoilInlineListDemo.astro';
+import FoilSectionDemo from './demos/FoilSectionDemo.astro';
 import FoilTagDemo from './demos/FoilTagDemo.astro';
 import FoilTextLinkDemo from './demos/FoilTextLinkDemo.astro';
+import FoilThemeToggleDemo from './demos/FoilThemeToggleDemo.astro';
 import CastleMarkDemo from './demos/CastleMarkDemo.astro';
 import ColorDemo from './demos/ColorDemo.astro';
 import DecalDemo from './demos/DecalDemo.astro';
@@ -62,4 +65,7 @@ export const ENTRY_DEMOS: Record<EntryId, EntryDemo> = {
   [FOIL.card]: { Demo: FoilCardDemo, tone: TONE.plain },
   [FOIL.descriptionList]: { Demo: FoilDescriptionListDemo, tone: TONE.plain },
   [FOIL.inlineList]: { Demo: FoilInlineListDemo, tone: TONE.contrast },
+  [FOIL.section]: { Demo: FoilSectionDemo, tone: TONE.plain, bleed: true },
+  [FOIL.eyebrow]: { Demo: FoilEyebrowDemo, tone: TONE.contrast },
+  [FOIL.themeToggle]: { Demo: FoilThemeToggleDemo, tone: TONE.plain },
 };

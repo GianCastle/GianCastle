@@ -31,6 +31,9 @@ export const FOIL = {
   card: 'card',
   descriptionList: 'description-list',
   inlineList: 'inline-list',
+  section: 'section',
+  eyebrow: 'eyebrow',
+  themeToggle: 'theme-toggle',
 } as const;
 
 export type FoundationId = (typeof FOUNDATION)[keyof typeof FOUNDATION];

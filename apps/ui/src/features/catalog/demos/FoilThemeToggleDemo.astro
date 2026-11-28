@@ -1,0 +1,29 @@
+---
+import { DEFAULT_THEME, THEME_EVENT, THEME_STORAGE_KEY } from '@giancastle/ui/theme';
+import { BUTTON_VARIANT, ThemeToggle } from '@gco.c/foil';
+
+const options = {
+  storageKey: THEME_STORAGE_KEY,
+  eventName: THEME_EVENT,
+  fallback: DEFAULT_THEME,
+};
+const labels = { dark: 'Dark theme on', light: 'Light theme on' };
+---
+
+<div class="stage">
+  <ThemeToggle client:load labels={labels} options={options} variant={BUTTON_VARIANT.outline} />
+  <p class="hint">It moves together with the toggle in the sidebar.</p>
+</div>
+
+<style>
+  .stage {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .hint {
+    color: var(--muted);
+  }
+</style>

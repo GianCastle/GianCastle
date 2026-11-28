@@ -1,5 +1,5 @@
 ---
-import { BUTTON_VARIANT, Button, LinkButton, SIZE } from '@gco.c/foil';
+import { BUTTON_SHAPE, BUTTON_VARIANT, Button, LinkButton, SIZE } from '@gco.c/foil';
 
 const VARIANTS = Object.values(BUTTON_VARIANT);
 const SIZES = Object.values(SIZE);
@@ -20,6 +20,15 @@ const SIZES = Object.values(SIZE);
       {SIZES.map(size => (
         <Button size={size}>{size}</Button>
       ))}
+    </dd>
+  </div>
+  <div class="row">
+    <dt class="label">Shape</dt>
+    <dd>
+      <Button shape={BUTTON_SHAPE.pill}>Pill</Button>
+      <Button shape={BUTTON_SHAPE.pill} variant={BUTTON_VARIANT.outline}>
+        Pill outline
+      </Button>
     </dd>
   </div>
   <div class="row">
