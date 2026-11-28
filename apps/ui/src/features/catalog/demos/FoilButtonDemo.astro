@@ -1,0 +1,67 @@
+---
+import { BUTTON_VARIANT, Button, LinkButton, SIZE } from '@gco.c/foil';
+
+const VARIANTS = Object.values(BUTTON_VARIANT);
+const SIZES = Object.values(SIZE);
+---
+
+<dl class="rows">
+  <div class="row">
+    <dt class="label">Variant</dt>
+    <dd>
+      {VARIANTS.map(variant => (
+        <Button variant={variant}>{variant}</Button>
+      ))}
+    </dd>
+  </div>
+  <div class="row">
+    <dt class="label">Size</dt>
+    <dd>
+      {SIZES.map(size => (
+        <Button size={size}>{size}</Button>
+      ))}
+    </dd>
+  </div>
+  <div class="row">
+    <dt class="label">State</dt>
+    <dd>
+      <Button disabled>Disabled</Button>
+      <Button busy>Saving</Button>
+    </dd>
+  </div>
+  <div class="row">
+    <dt class="label">As a link</dt>
+    <dd>
+      <LinkButton href="#demo">Solid link</LinkButton>
+      <LinkButton href="#demo" variant={BUTTON_VARIANT.outline}>
+        Outline link
+      </LinkButton>
+    </dd>
+  </div>
+</dl>
+
+<style>
+  .rows {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: minmax(0, 7rem) minmax(0, 1fr);
+    align-items: center;
+    gap: 1rem;
+  }
+
+  dt {
+    color: var(--muted);
+  }
+
+  dd {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.9rem;
+  }
+</style>

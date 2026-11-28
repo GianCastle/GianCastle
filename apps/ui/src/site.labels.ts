@@ -10,7 +10,7 @@ export const SITE_COPY = {
   cover: {
     title: 'The start list',
     lede: 'Every piece of the design language, with its number.',
-    legend: 'Orange bands are foundations, teal bands are components.',
+    legend: 'Orange bands are foundations, teal bands are components, pink bands are Foil pieces.',
   },
   nav: {
     label: 'Catalog',
@@ -23,10 +23,12 @@ export const SITE_COPY = {
   kinds: {
     [ENTRY_KIND.foundation]: 'Foundations',
     [ENTRY_KIND.component]: 'Components',
+    [ENTRY_KIND.foil]: 'Foil',
   } satisfies Record<EntryKind, string>,
   kind: {
     [ENTRY_KIND.foundation]: 'Foundation',
     [ENTRY_KIND.component]: 'Component',
+    [ENTRY_KIND.foil]: 'Foil',
   } satisfies Record<EntryKind, string>,
   anchors: {
     [ENTRY_ANCHOR.demo]: 'Live',

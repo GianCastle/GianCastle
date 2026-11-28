@@ -6,6 +6,11 @@ type PostsCopy = {
   backHome: string;
   translatedNote: string;
   readOriginal: string;
+  translated: string;
+  filedUnder: string;
+  copyLink: string;
+  linkCopied: string;
+  backToTop: string;
   readPosts: string;
   readingTime: (minutes: number) => string;
 };
@@ -17,6 +22,11 @@ export const POSTS_COPY: Record<Locale, PostsCopy> = {
     backHome: 'Todas las entradas',
     translatedNote: 'Traducido del inglés.',
     readOriginal: 'Leer el original',
+    translated: 'Traducción',
+    filedUnder: 'Archivado en',
+    copyLink: 'Copiar enlace',
+    linkCopied: 'Enlace copiado',
+    backToTop: 'Volver arriba',
     readPosts: 'Leer',
     readingTime: minutes => `${minutes} min de lectura`,
   },
@@ -26,6 +36,11 @@ export const POSTS_COPY: Record<Locale, PostsCopy> = {
     backHome: 'All posts',
     translatedNote: 'Translated from Spanish.',
     readOriginal: 'Read the original',
+    translated: 'Translation',
+    filedUnder: 'Filed under',
+    copyLink: 'Copy link',
+    linkCopied: 'Link copied',
+    backToTop: 'Back to top',
     readPosts: 'Read',
     readingTime: minutes => `${minutes} min read`,
   },

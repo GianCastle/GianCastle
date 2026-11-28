@@ -18,10 +18,12 @@ import StageProfile from '@giancastle/ui/components/StageProfile.astro';
 import type { Locale } from '@giancastle/ui/locale';
 import { plateSiteLinks } from '@giancastle/ui/site-plate';
 import { AUTHOR, SITE } from '@giancastle/ui/sites';
+import { PROFILE_CONTENT } from '@/features/profile/profile.content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { buildProfileJsonLd } from '@/lib/seo/profile.jsonld';
 import { HOME_SECTIONS, PAGE, SECTION_ID, alternateFor } from '@/routes';
 import { HOME_CONTENT } from './home.content';
+import OfferToolbox from './OfferToolbox.astro';
 
 interface Props {
   locale: Locale;
@@ -29,6 +31,7 @@ interface Props {
 
 const { locale } = Astro.props;
 const { hero, nav, proof, value, process, ways, closer } = HOME_CONTENT[locale];
+const { toolbox } = PROFILE_CONTENT[locale];
 const alternate = alternateFor(PAGE.home, locale);
 const sections = HOME_SECTIONS.map(id => ({ id, label: nav.sectionLabels[id] }));
 ---
@@ -81,7 +84,8 @@ const sections = HOME_SECTIONS.map(id => ({ id, label: nav.sectionLabels[id] }))
 
     <Band id={SECTION_ID.ways} label={ways.label}>
       <Kicker as="h2">{ways.label}</Kicker>
-      <OfferList items={ways.items} />
+      <OfferList items={ways.items} flat />
+      <OfferToolbox legend={ways.toolboxLegend} groups={toolbox.groups} />
     </Band>
   </main>
 

@@ -1,5 +1,7 @@
 ---
+import { Badge } from '@gco.c/foil';
 import { formatDate, formatReadingTime } from '../posts.format';
+import { POSTS_COPY } from '../posts.labels';
 import type { Post } from '../posts.query';
 
 interface Props {
@@ -9,8 +11,11 @@ interface Props {
 const { post } = Astro.props;
 ---
 
-<p class="label text-muted">
-  <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date, post.locale)}</time>
-  <span aria-hidden="true"> · </span>
-  {formatReadingTime(post.readingMinutes, post.locale)}
+<p class="label flex flex-wrap items-center gap-x-3 gap-y-2 text-muted">
+  <span>
+    <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date, post.locale)}</time>
+    <span aria-hidden="true"> · </span>
+    {formatReadingTime(post.readingMinutes, post.locale)}
+  </span>
+  {post.data.translated && <Badge>{POSTS_COPY[post.locale].translated}</Badge>}
 </p>

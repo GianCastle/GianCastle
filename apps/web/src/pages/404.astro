@@ -3,8 +3,8 @@ import Band from '@giancastle/ui/components/Band.astro';
 import Heavy from '@giancastle/ui/components/Heavy.astro';
 import Kicker from '@giancastle/ui/components/Kicker.astro';
 import Masthead from '@giancastle/ui/components/Masthead.astro';
-import { AUTHOR } from '@giancastle/ui/sites';
-import { LinkButton } from '@gco.c/foil';
+import { AUTHOR, SITES } from '@giancastle/ui/sites';
+import { LinkButton, TextLink } from '@gco.c/foil';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { PAGE } from '@/routes';
 ---
@@ -17,5 +17,9 @@ import { PAGE } from '@/routes';
       <Heavy as="h1">Wrong turn.</Heavy>
     </div>
     <LinkButton href={PAGE.home}>Back home</LinkButton>
+    <p class="mt-8 text-muted">
+      Or read the <TextLink href={SITES.blog}>blog</TextLink> or browse the{' '}
+      <TextLink href={SITES.ui}>design language</TextLink>.
+    </p>
   </Band>
 </BaseLayout>

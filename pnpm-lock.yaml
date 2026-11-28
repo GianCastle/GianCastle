@@ -30,8 +30,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@gco.c/foil':
-        specifier: ^0.1.0
-        version: 0.1.0(react@19.3.1)
+        specifier: ^0.2.0
+        version: 0.2.0(react@19.3.1)
       '@giancastle/ui':
         specifier: workspace:*
         version: link:../../packages/ui
@@ -66,15 +66,27 @@ importers:
 
   apps/ui:
     dependencies:
+      '@astrojs/react':
+        specifier: ^7.1.9
+        version: 7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@astrojs/sitemap':
         specifier: ^3.7.6
         version: 3.7.6
+      '@gco.c/foil':
+        specifier: ^0.2.0
+        version: 0.2.0(react@19.3.1)
       '@giancastle/ui':
         specifier: workspace:*
         version: link:../../packages/ui
       astro:
         specifier: ^7.4.13
         version: 7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
     devDependencies:
       '@astrojs/check':
         specifier: ^0.9.12
@@ -82,6 +94,12 @@ importers:
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@types/react':
+        specifier: ^19.3.3
+        version: 19.3.3
+      '@types/react-dom':
+        specifier: ^19.3.0
+        version: 19.3.0(@types/react@19.3.3)
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -98,8 +116,8 @@ importers:
         specifier: ^3.7.6
         version: 3.7.6
       '@gco.c/foil':
-        specifier: ^0.1.0
-        version: 0.1.0(react@19.3.1)
+        specifier: ^0.2.0
+        version: 0.2.0(react@19.3.1)
       '@giancastle/ui':
         specifier: workspace:*
         version: link:../../packages/ui
@@ -438,8 +456,8 @@ packages:
   '@fontsource/barlow-condensed@5.3.0':
     resolution: {integrity: sha512-RA7MmIx0v3eQ6Gcf74qLVLOwLB0GpPOzx+eU9iG/AmCnSJGcIWYeU8y6CEMGZ210MGwGg5CZhzLkkvyZdTTk1g==}
 
-  '@gco.c/foil@0.1.0':
-    resolution: {integrity: sha512-PGAbH70p/dS8B2y0xrDTwKYzmObhR52iA2s6FBQqorhFf3O7lWzRKxy6h+cLptVcbZeZ9LiUJvNmaZXCJuqehQ==}
+  '@gco.c/foil@0.2.0':
+    resolution: {integrity: sha512-xFGkOsM7iC1rOyrZ5HX/ZvC5kPCvW4TF3Zu1wYh+DBQvT1oJIJjRd2JoKsIqSgi8YbCdA4z0sqs6iiy0UvaL+A==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
 
@@ -2388,7 +2406,7 @@ snapshots:
 
   '@fontsource/barlow-condensed@5.3.0': {}
 
-  '@gco.c/foil@0.1.0(react@19.3.1)':
+  '@gco.c/foil@0.2.0(react@19.3.1)':
     dependencies:
       react: 19.3.1
 

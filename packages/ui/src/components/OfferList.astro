@@ -11,14 +11,19 @@ interface Props {
     featured?: boolean;
     cta: { label: string; href: string; download?: boolean };
   }[];
+  flat?: boolean;
 }
 
-const { items } = Astro.props;
+const { items, flat = false } = Astro.props;
+const tiltFor = (index: number) => {
+  if (flat) return 'none';
+  return index % 2 === 0 ? 'left' : 'right';
+};
 ---
 
 <ul class="offers">
   {items.map((item, index) => (
-    <Sticker as="li" featured={item.featured ?? false} tilt={index % 2 === 0 ? 'left' : 'right'}>
+    <Sticker as="li" featured={item.featured ?? false} tilt={tiltFor(index)}>
       <div class="offer">
         {item.tag && <p class="label chip tag">{item.tag}</p>}
         <Heavy as="h3" size="figure">

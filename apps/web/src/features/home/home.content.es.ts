@@ -27,7 +27,7 @@ export const HOME_ES: HomeContent = {
       [SECTION_ID.proof]: 'Resultados',
       [SECTION_ID.value]: 'Lo que aporto',
       [SECTION_ID.process]: 'Cómo trabajo',
-      [SECTION_ID.ways]: 'Trabaja conmigo',
+      [SECTION_ID.ways]: 'Trabajemos juntos',
     },
   },
   proof: {
@@ -170,7 +170,8 @@ export const HOME_ES: HomeContent = {
     ],
   },
   ways: {
-    label: 'Dos formas de trabajar conmigo',
+    label: 'Dos formas de trabajar juntos, una caja de herramientas',
+    toolboxLegend: 'En cualquier caso, esto viene conmigo',
     items: [
       {
         tag: 'Disponible para freelance',

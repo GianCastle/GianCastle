@@ -1,0 +1,60 @@
+---
+import { TAG_VARIANT, Tag } from '@gco.c/foil';
+
+const LABELS = ['TypeScript', 'Astro', 'React', 'Node'] as const;
+const LINKS = [
+  { text: 'Button', href: '/button/' },
+  { text: 'Badge', href: '/badge/' },
+  { text: 'Text link', href: '/text-link/' },
+] as const;
+---
+
+<dl class="rows">
+  <div class="row">
+    <dt class="label">Labels</dt>
+    <dd>
+      {LABELS.map(label => (
+        <Tag>{label}</Tag>
+      ))}
+    </dd>
+  </div>
+  <div class="row">
+    <dt class="label">Solid</dt>
+    <dd>
+      <Tag variant={TAG_VARIANT.solid}>Toolbox</Tag>
+    </dd>
+  </div>
+  <div class="row">
+    <dt class="label">Links</dt>
+    <dd>
+      {LINKS.map(link => (
+        <Tag href={link.href}>{link.text}</Tag>
+      ))}
+    </dd>
+  </div>
+</dl>
+
+<style>
+  .rows {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: minmax(0, 7rem) minmax(0, 1fr);
+    align-items: center;
+    gap: 1rem;
+  }
+
+  dt {
+    color: var(--muted);
+  }
+
+  dd {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+</style>

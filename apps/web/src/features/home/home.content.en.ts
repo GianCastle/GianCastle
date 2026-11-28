@@ -27,7 +27,7 @@ export const HOME_EN: HomeContent = {
       [SECTION_ID.proof]: 'Results',
       [SECTION_ID.value]: 'What I bring',
       [SECTION_ID.process]: 'How I work',
-      [SECTION_ID.ways]: 'Work with me',
+      [SECTION_ID.ways]: 'Working together',
     },
   },
   proof: {
@@ -170,7 +170,8 @@ export const HOME_EN: HomeContent = {
     ],
   },
   ways: {
-    label: 'Two ways to work with me',
+    label: 'Two ways to work together, one toolbox',
+    toolboxLegend: 'Either way, this comes with me',
     items: [
       {
         tag: 'Open for freelance',
