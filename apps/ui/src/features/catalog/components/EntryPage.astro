@@ -3,7 +3,7 @@ import { getNeighbours } from '../catalog.query';
 import { ENTRY_DEMOS } from '../catalog.demos';
 import type { Entry } from '../catalog.types';
 import EntryLayout from '@/layouts/EntryLayout.astro';
-import { ENTRY_ANCHOR, sourceHref } from '@/routes';
+import { ENTRY_ANCHOR, sourceHref, sourcePath } from '@/routes';
 import { SITE_COPY } from '@/site.labels';
 import EntryPager from './EntryPager.astro';
 import PropsTable from './PropsTable.astro';
@@ -69,8 +69,8 @@ const sections = showsSections ? sectionIds.map(id => ({ id, label: anchors[id] 
     {entry.source && (
       <p class="source">
         <span class="label">{SITE_COPY.nav.source}</span>
-        <a href={sourceHref(entry.source)}>
-          <code>packages/ui/src/{entry.source}</code>
+        <a href={sourceHref(entry.kind, entry.source)}>
+          <code>{sourcePath(entry.kind, entry.source)}</code>
         </a>
       </p>
     )}

@@ -1,6 +1,11 @@
 import { TONE, type Tone } from '@giancastle/ui/theme';
 import type { AstroComponentFactory } from 'astro/runtime/server/index.js';
-import { COMPONENT, FOUNDATION, type EntryId } from './catalog.entries';
+import { COMPONENT, FOIL, FOUNDATION, type EntryId } from './catalog.entries';
+import FoilBadgeDemo from './demos/FoilBadgeDemo.astro';
+import FoilButtonDemo from './demos/FoilButtonDemo.astro';
+import FoilIconButtonDemo from './demos/FoilIconButtonDemo.astro';
+import FoilTagDemo from './demos/FoilTagDemo.astro';
+import FoilTextLinkDemo from './demos/FoilTextLinkDemo.astro';
 import CastleMarkDemo from './demos/CastleMarkDemo.astro';
 import ColorDemo from './demos/ColorDemo.astro';
 import DecalDemo from './demos/DecalDemo.astro';
@@ -46,4 +51,9 @@ export const ENTRY_DEMOS: Record<EntryId, EntryDemo> = {
   [COMPONENT.sticker]: { Demo: StickerDemo, tone: TONE.plain },
   [COMPONENT.castleMark]: { Demo: CastleMarkDemo, tone: TONE.contrast },
   [COMPONENT.footerNav]: { Demo: FooterNavDemo, tone: TONE.contrast },
+  [FOIL.button]: { Demo: FoilButtonDemo, tone: TONE.plain },
+  [FOIL.iconButton]: { Demo: FoilIconButtonDemo, tone: TONE.contrast },
+  [FOIL.textLink]: { Demo: FoilTextLinkDemo, tone: TONE.plain },
+  [FOIL.badge]: { Demo: FoilBadgeDemo, tone: TONE.contrast },
+  [FOIL.tag]: { Demo: FoilTagDemo, tone: TONE.plain },
 };

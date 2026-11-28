@@ -1,0 +1,49 @@
+---
+import { Tag } from '@gco.c/foil';
+import type { ProfileContent } from './profile.types';
+
+interface Props {
+  groups: ProfileContent['toolbox']['groups'];
+}
+
+const { groups } = Astro.props;
+---
+
+<dl class="groups">
+  {groups.map(group => (
+    <div class="group rule-top">
+      <dt class="label">{group.name}</dt>
+      <dd>
+        {group.items.map(item => (
+          <Tag>{item}</Tag>
+        ))}
+      </dd>
+    </div>
+  ))}
+</dl>
+
+<style>
+  .groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    padding-top: 0.9rem;
+  }
+
+  dt {
+    color: var(--muted);
+  }
+
+  dd {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+</style>

@@ -1,0 +1,56 @@
+---
+import type { Locale } from '@giancastle/ui/locale';
+import { BUTTON_VARIANT, Button, IconButton, SIZE } from '@gco.c/foil';
+import { POSTS_COPY } from '../posts.labels';
+
+interface Props {
+  locale: Locale;
+}
+
+const copy = POSTS_COPY[Astro.props.locale];
+---
+
+<div class="flex items-center gap-3" data-post-actions>
+  <Button
+    variant={BUTTON_VARIANT.outline}
+    size={SIZE.sm}
+    data-copy-link
+    data-idle-label={copy.copyLink}
+    data-done-label={copy.linkCopied}
+  >
+    <span aria-live="polite" data-copy-label>
+      {copy.copyLink}
+    </span>
+  </Button>
+  <IconButton label={copy.backToTop} size={SIZE.sm} data-back-to-top>
+    <span aria-hidden="true">↑</span>
+  </IconButton>
+</div>
+
+<script>
+  const FEEDBACK_MS = 2000;
+
+  const bindCopy = (button: HTMLButtonElement) => {
+    const label = button.querySelector<HTMLElement>('[data-copy-label]');
+    const { idleLabel, doneLabel } = button.dataset;
+    if (!label || !idleLabel || !doneLabel) return;
+
+    button.addEventListener('click', async () => {
+      await navigator.clipboard.writeText(window.location.href);
+      label.textContent = doneLabel;
+      window.setTimeout(() => {
+        label.textContent = idleLabel;
+      }, FEEDBACK_MS);
+    });
+  };
+
+  const bindTop = (button: HTMLButtonElement) => {
+    button.addEventListener('click', () => {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+    });
+  };
+
+  document.querySelectorAll<HTMLButtonElement>('[data-copy-link]').forEach(bindCopy);
+  document.querySelectorAll<HTMLButtonElement>('[data-back-to-top]').forEach(bindTop);
+</script>

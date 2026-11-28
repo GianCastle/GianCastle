@@ -1,0 +1,45 @@
+---
+import { BUTTON_VARIANT, IconButton, SIZE } from '@gco.c/foil';
+
+const ICONS = [
+  { label: 'Close', glyph: '×', variant: BUTTON_VARIANT.outline, size: SIZE.sm },
+  { label: 'Back to top', glyph: '↑', variant: BUTTON_VARIANT.outline, size: SIZE.md },
+  { label: 'Open menu', glyph: '≡', variant: BUTTON_VARIANT.solid, size: SIZE.md },
+  { label: 'Next', glyph: '→', variant: BUTTON_VARIANT.ghost, size: SIZE.lg },
+] as const;
+---
+
+<ul class="icons">
+  {ICONS.map(icon => (
+    <li>
+      <IconButton label={icon.label} variant={icon.variant} size={icon.size}>
+        <span aria-hidden="true">{icon.glyph}</span>
+      </IconButton>
+      <span class="label name">{icon.label}</span>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  li {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .icons :global(.foil-icon-button) {
+    font-size: 1.1rem;
+  }
+
+  .name {
+    color: var(--muted);
+    font-size: 0.6875rem;
+  }
+</style>

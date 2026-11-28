@@ -1,0 +1,24 @@
+---
+import { Badge, STATUS } from '@gco.c/foil';
+
+const BADGES = [
+  { status: STATUS.neutral, text: 'Draft' },
+  { status: STATUS.success, text: 'Live' },
+  { status: STATUS.warning, text: 'Expiring' },
+  { status: STATUS.danger, text: 'Failed' },
+] as const;
+---
+
+<div class="badges">
+  {BADGES.map(badge => (
+    <Badge status={badge.status}>{badge.text}</Badge>
+  ))}
+</div>
+
+<style>
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+</style>
