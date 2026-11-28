@@ -3,7 +3,10 @@ import type { AstroComponentFactory } from 'astro/runtime/server/index.js';
 import { COMPONENT, FOIL, FOUNDATION, type EntryId } from './catalog.entries';
 import FoilBadgeDemo from './demos/FoilBadgeDemo.astro';
 import FoilButtonDemo from './demos/FoilButtonDemo.astro';
+import FoilCardDemo from './demos/FoilCardDemo.astro';
+import FoilDescriptionListDemo from './demos/FoilDescriptionListDemo.astro';
 import FoilIconButtonDemo from './demos/FoilIconButtonDemo.astro';
+import FoilInlineListDemo from './demos/FoilInlineListDemo.astro';
 import FoilTagDemo from './demos/FoilTagDemo.astro';
 import FoilTextLinkDemo from './demos/FoilTextLinkDemo.astro';
 import CastleMarkDemo from './demos/CastleMarkDemo.astro';
@@ -56,4 +59,7 @@ export const ENTRY_DEMOS: Record<EntryId, EntryDemo> = {
   [FOIL.textLink]: { Demo: FoilTextLinkDemo, tone: TONE.plain },
   [FOIL.badge]: { Demo: FoilBadgeDemo, tone: TONE.contrast },
   [FOIL.tag]: { Demo: FoilTagDemo, tone: TONE.plain },
+  [FOIL.card]: { Demo: FoilCardDemo, tone: TONE.plain },
+  [FOIL.descriptionList]: { Demo: FoilDescriptionListDemo, tone: TONE.plain },
+  [FOIL.inlineList]: { Demo: FoilInlineListDemo, tone: TONE.contrast },
 };

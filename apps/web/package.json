@@ -21,7 +21,7 @@
   "dependencies": {
     "@astrojs/react": "^7.1.9",
     "@astrojs/sitemap": "^3.7.6",
-    "@gco.c/foil": "^0.1.0",
+    "@gco.c/foil": "^0.2.0",
     "@giancastle/ui": "workspace:*",
     "astro": "^7.4.13",
     "react": "^19.3.1",

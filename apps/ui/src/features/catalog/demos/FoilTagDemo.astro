@@ -1,5 +1,5 @@
 ---
-import { Tag } from '@gco.c/foil';
+import { TAG_VARIANT, Tag } from '@gco.c/foil';
 
 const LABELS = ['TypeScript', 'Astro', 'React', 'Node'] as const;
 const LINKS = [
@@ -16,6 +16,12 @@ const LINKS = [
       {LABELS.map(label => (
         <Tag>{label}</Tag>
       ))}
+    </dd>
+  </div>
+  <div class="row">
+    <dt class="label">Solid</dt>
+    <dd>
+      <Tag variant={TAG_VARIANT.solid}>Toolbox</Tag>
     </dd>
   </div>
   <div class="row">

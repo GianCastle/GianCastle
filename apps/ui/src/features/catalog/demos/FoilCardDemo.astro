@@ -1,0 +1,21 @@
+---
+import { Card } from '@gco.c/foil';
+---
+
+<div class="pair">
+  <Card legend="Shipping">
+    <p>Leaves the warehouse in two days and arrives within the week.</p>
+  </Card>
+  <Card>
+    <p>The same surface without a legend, for a block that needs no name.</p>
+  </Card>
+</div>
+
+<style>
+  .pair {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 2rem;
+    padding-top: 1rem;
+  }
+</style>

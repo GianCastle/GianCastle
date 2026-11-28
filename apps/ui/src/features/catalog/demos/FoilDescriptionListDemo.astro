@@ -1,0 +1,32 @@
+---
+import { DescriptionList } from '@gco.c/foil';
+
+const ORDER = [
+  { term: 'Order', detail: 'A-2048' },
+  { term: 'Placed', detail: '12 November 2026' },
+  { term: 'Ships to', detail: 'Santo Domingo, Dominican Republic' },
+  { term: 'Status', detail: 'Packed, waiting for the carrier' },
+] as const;
+---
+
+<div class="widths">
+  <DescriptionList items={ORDER} />
+  <div class="narrow">
+    <DescriptionList items={ORDER} />
+  </div>
+</div>
+
+<style>
+  .widths {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 2.5rem;
+  }
+
+  @media (max-width: 48rem) {
+    .widths {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

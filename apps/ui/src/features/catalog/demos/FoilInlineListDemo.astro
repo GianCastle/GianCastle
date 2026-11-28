@@ -1,0 +1,15 @@
+---
+import { InlineList } from '@gco.c/foil';
+
+const TOOLS = ['TypeScript', 'React', 'Astro', 'Node.js', 'PostgreSQL', 'Docker'] as const;
+---
+
+<div class="sample">
+  <InlineList items={TOOLS} />
+</div>
+
+<style>
+  .sample {
+    font-size: 1.25rem;
+  }
+</style>

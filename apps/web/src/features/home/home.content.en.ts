@@ -171,6 +171,7 @@ export const HOME_EN: HomeContent = {
   },
   ways: {
     label: 'Two ways to work together, one toolbox',
+    toolboxLegend: 'Either way, this comes with me',
     items: [
       {
         tag: 'Open for freelance',

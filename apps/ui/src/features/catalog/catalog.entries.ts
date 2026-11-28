@@ -28,6 +28,9 @@ export const FOIL = {
   textLink: 'text-link',
   badge: 'badge',
   tag: 'tag',
+  card: 'card',
+  descriptionList: 'description-list',
+  inlineList: 'inline-list',
 } as const;
 
 export type FoundationId = (typeof FOUNDATION)[keyof typeof FOUNDATION];

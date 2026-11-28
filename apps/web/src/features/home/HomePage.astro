@@ -19,11 +19,11 @@ import type { Locale } from '@giancastle/ui/locale';
 import { plateSiteLinks } from '@giancastle/ui/site-plate';
 import { AUTHOR, SITE } from '@giancastle/ui/sites';
 import { PROFILE_CONTENT } from '@/features/profile/profile.content';
-import Toolbox from '@/features/profile/Toolbox.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { buildProfileJsonLd } from '@/lib/seo/profile.jsonld';
 import { HOME_SECTIONS, PAGE, SECTION_ID, alternateFor } from '@/routes';
 import { HOME_CONTENT } from './home.content';
+import OfferToolbox from './OfferToolbox.astro';
 
 interface Props {
   locale: Locale;
@@ -84,11 +84,8 @@ const sections = HOME_SECTIONS.map(id => ({ id, label: nav.sectionLabels[id] }))
 
     <Band id={SECTION_ID.ways} label={ways.label}>
       <Kicker as="h2">{ways.label}</Kicker>
-      <OfferList items={ways.items} />
-      <div class="mt-16">
-        <Kicker as="h3">{toolbox.label}</Kicker>
-        <Toolbox groups={toolbox.groups} />
-      </div>
+      <OfferList items={ways.items} flat />
+      <OfferToolbox legend={ways.toolboxLegend} groups={toolbox.groups} />
     </Band>
   </main>
 

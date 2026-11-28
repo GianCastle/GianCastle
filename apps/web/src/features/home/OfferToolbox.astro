@@ -1,0 +1,54 @@
+---
+import type { ProfileContent } from '@/features/profile/profile.types';
+import { Toolbox } from '@/features/profile/Toolbox';
+
+interface Props {
+  legend: string;
+  groups: ProfileContent['toolbox']['groups'];
+}
+
+const { legend, groups } = Astro.props;
+---
+
+<div class="joins" aria-hidden="true">
+  <span></span>
+  <span></span>
+</div>
+<div class="toolbox">
+  <Toolbox legend={legend} groups={groups} />
+</div>
+
+<style>
+  .joins {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    column-gap: clamp(1.5rem, 3vw, 3rem);
+  }
+
+  .joins span {
+    justify-self: center;
+    width: 3px;
+    height: clamp(1.75rem, 3.5vw, 2.75rem);
+    background: var(--fg);
+  }
+
+  .toolbox {
+    --foil-font-display: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
+  }
+
+  .toolbox :global(.foil-card) {
+    padding-inline: clamp(1.25rem, 3vw, 2.25rem);
+  }
+
+  .toolbox :global(.foil-dl__term) {
+    font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+    font-style: italic;
+    font-weight: 900;
+    line-height: 0.95;
+    text-transform: uppercase;
+  }
+
+  .toolbox :global(.foil-dl__detail) {
+    font-size: 1.05rem;
+  }
+</style>

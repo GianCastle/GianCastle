@@ -133,6 +133,89 @@ export const FOIL_DOCS: Record<FoilId, EntryDoc> = {
         body: 'Without href it renders a span. With href it renders an anchor and gains hover and focus styles. The type makes it one or the other.',
       },
     ],
-    props: [{ name: 'href', type: 'string', description: 'Makes the tag a link.' }],
+    props: [
+      { name: 'href', type: 'string', description: 'Makes the tag a link.' },
+      {
+        name: 'variant',
+        type: "'soft' | 'solid'",
+        description: 'Soft sits back in a list. Solid is for the one label that names a group.',
+      },
+    ],
+  },
+  [FOIL.card]: {
+    title: 'Card',
+    lede: 'A bordered surface that can carry its own name on the top edge.',
+    source: 'react/Card.tsx',
+    notes: [
+      {
+        heading: 'Why it exists',
+        body: 'Related content needs a frame that says these things belong together. The legend sits on the border, the way a fieldset names a group of inputs, so the title costs no extra row.',
+      },
+      {
+        heading: 'Where it is used',
+        body: 'The toolbox under the two offers on giancastle.com is a Card with a legend and a description list inside.',
+      },
+      {
+        heading: 'Leave it out when',
+        body: 'There is only one block on the page. A frame around the only thing there is just a border.',
+      },
+    ],
+    props: [
+      {
+        name: 'legend',
+        type: 'ReactNode',
+        description: 'The name of the group, mounted on the top border.',
+      },
+    ],
+  },
+  [FOIL.descriptionList]: {
+    title: 'Description list',
+    lede: 'Terms and their details in ruled rows, on a real dl.',
+    source: 'react/DescriptionList.tsx',
+    notes: [
+      {
+        heading: 'Why it exists',
+        body: 'Label and value pairs show up in every product, from an order summary to a profile. A table is too heavy for them and loose paragraphs lose the pairing.',
+      },
+      {
+        heading: 'It adapts by itself',
+        body: 'The rows are two columns until the list itself gets narrow, then the term moves above the detail. It reads its own width with a container query, so it works the same in a sidebar and in a full page.',
+      },
+      {
+        heading: 'Display type',
+        body: 'Terms use the --foil-font-display token, which falls back to the body face. A brand points it at its own display font and the piece stays generic.',
+      },
+    ],
+    props: [
+      {
+        name: 'items',
+        type: 'ReadonlyArray<{ term: ReactNode; detail: ReactNode }>',
+        required: true,
+        description: 'One row each. The detail can be text or another piece.',
+      },
+    ],
+  },
+  [FOIL.inlineList]: {
+    title: 'Inline list',
+    lede: 'A list that reads as a line, with a mark between items.',
+    source: 'react/InlineList.tsx',
+    notes: [
+      {
+        heading: 'Why it exists',
+        body: 'Ten short items as tags are ten boxes fighting for attention. Joined with commas they stop being a list for a screen reader. This keeps the ul and li and draws the separator in CSS.',
+      },
+      {
+        heading: 'Use it for',
+        body: 'Short, equal items where none is more important than the rest, such as tools, formats or locations.',
+      },
+    ],
+    props: [
+      {
+        name: 'items',
+        type: 'ReadonlyArray<ReactNode>',
+        required: true,
+        description: 'The entries, in order.',
+      },
+    ],
   },
 };
