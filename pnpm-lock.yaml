@@ -91,15 +91,27 @@ importers:
 
   apps/web:
     dependencies:
+      '@astrojs/react':
+        specifier: ^7.1.9
+        version: 7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@astrojs/sitemap':
         specifier: ^3.7.6
         version: 3.7.6
+      '@gco.c/foil':
+        specifier: ^0.1.0
+        version: 0.1.0(react@19.3.1)
       '@giancastle/ui':
         specifier: workspace:*
         version: link:../../packages/ui
       astro:
         specifier: ^7.4.13
         version: 7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
     devDependencies:
       '@astrojs/check':
         specifier: ^0.9.12
@@ -107,6 +119,12 @@ importers:
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@types/react':
+        specifier: ^19.3.3
+        version: 19.3.3
+      '@types/react-dom':
+        specifier: ^19.3.0
+        version: 19.3.0(@types/react@19.3.3)
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5

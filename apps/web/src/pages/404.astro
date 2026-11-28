@@ -3,8 +3,8 @@ import Band from '@giancastle/ui/components/Band.astro';
 import Heavy from '@giancastle/ui/components/Heavy.astro';
 import Kicker from '@giancastle/ui/components/Kicker.astro';
 import Masthead from '@giancastle/ui/components/Masthead.astro';
-import Pill from '@giancastle/ui/components/Pill.astro';
 import { AUTHOR } from '@giancastle/ui/sites';
+import { LinkButton } from '@gco.c/foil';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { PAGE } from '@/routes';
 ---
@@ -16,6 +16,6 @@ import { PAGE } from '@/routes';
     <div class="mb-10 mt-6">
       <Heavy as="h1">Wrong turn.</Heavy>
     </div>
-    <Pill href={PAGE.home}>Back home</Pill>
+    <LinkButton href={PAGE.home}>Back home</LinkButton>
   </Band>
 </BaseLayout>

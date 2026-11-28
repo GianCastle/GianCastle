@@ -1,5 +1,6 @@
 @import 'tailwindcss';
 @import '@giancastle/ui/theme.css';
+@import '@gco.c/foil/styles.css';
 
 @page {
   size: A4;
