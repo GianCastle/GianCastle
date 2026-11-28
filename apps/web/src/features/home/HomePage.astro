@@ -85,11 +85,10 @@ const sections = HOME_SECTIONS.map(id => ({ id, label: nav.sectionLabels[id] }))
     <Band id={SECTION_ID.ways} label={ways.label}>
       <Kicker as="h2">{ways.label}</Kicker>
       <OfferList items={ways.items} />
-    </Band>
-
-    <Band tone="contrast" size="compact" label={toolbox.label}>
-      <Kicker as="h2">{toolbox.label}</Kicker>
-      <Toolbox groups={toolbox.groups} />
+      <div class="mt-16">
+        <Kicker as="h3">{toolbox.label}</Kicker>
+        <Toolbox groups={toolbox.groups} />
+      </div>
     </Band>
   </main>
 
