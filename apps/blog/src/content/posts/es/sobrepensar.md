@@ -38,21 +38,19 @@ Aquellas "Algunas Personas" somos nosotros... los que pensamos en exceso o Overt
 
 <hr />
 
-##### En vez de arrojarte a ella, trépala
+## En vez de arrojarte a ella, trépala
 
-<hr />
-
-###### Fíjate cuando estás pensando demasiado
+### Fíjate cuando estás pensando demasiado
 
 La conciencia es el primer paso para poner fin al pensamiento excesivo. Empieza a prestar atención a la forma en que piensas. Cuando te des cuenta de que estás repitiendo eventos en tú mente una y otra vez, o preocupándote por cosas que no puedes controlar, reconoce y acepta que tus pensamientos no son productivos. No esperes a que te duela el hombro por haberte arrumbado a la pared unas cuantas veces.
 
-###### Desafia tus pensamientos (#***aceptaelreto***)
+### Desafia tus pensamientos (#***aceptaelreto***)
 Es super fácil dejarse llevar por pensamientos negativos. Antes de que concluyas que llamar al trabajo para decir que estás enfermo va a hacer que te despidan, o que viste a tú fulana hablar con otro fulano e imaginarte que ya tienes dos cuernos de 40kg a cada costado de tu frente, **reconoce** que tus pensamientos pueden ser exageradamente negativos. Tenemos que aprender a reconocer y reemplazar los errores de nuestra mente antes de que nos lleven a una frenesí total.
 
-###### Cambia tú enfoque a una resolución activa de problemas
+### Cambia tú enfoque a una resolución activa de problemas
 Hablar de tus problemas no es útil, pero buscar soluciones sí lo es. Hazte las preguntas de qué pasos puedes tomar para aprender de un error o evitar un problema futuro en lugar de preguntar por qué sucedió algo, pregúntate qué puedes hacer al respecto.
 
-###### Cambia de sintonia
+### Cambia de sintonia
 Decirte a ti mismo que dejes de pensar en algo puede ser contraproducente. Cuanto más intentas evitar que el pensamiento entre en tu cerebro, más probable es que siga apareciendo.
 
 > ¿Quieres saber una de las principales razones por las que piensas demasiado?
@@ -60,6 +58,6 @@ Decirte a ti mismo que dejes de pensar en algo puede ser contraproducente. Cuant
 
 Ocuparse en algo es la mejor manera de hacer el switch. Ve al gimnasio, participa en una conversación sobre un tema completamente diferente ("lambe" si tienes que) o trabaja en un proyecto que distraiga tu mente de un aluvión de pensamientos negativos.
 
-###### Programa tiempo para reflexionar
+### Programa tiempo para reflexionar
 
 No es productivo tratar los problemas durante largos períodos de tiempo, pero una breve reflexión sí. Por ejemplo, pensar en cómo podrías hacer las cosas de manera diferente o reconocer las posibles trampas de un plan, puede ayudarte a mejorar en el futuro. Incorpora 20 minutos de "tiempo para pensar" en tú día a día. Durante este tiempo, te permites preocuparte y reflexionar sobre lo que quieras. Luego, cuando se acabe el tiempo, pasa a algo más productivo. Cuando se dé cuenta de que está pensando demasiado fuera de su horario programado, recuérdese que lo pensará más tarde. No hay peor vampiro de tiempo que pensar. Mantente firme con la idea de que sólo será por ese instante, no más.

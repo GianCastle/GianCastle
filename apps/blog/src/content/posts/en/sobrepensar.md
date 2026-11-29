@@ -38,21 +38,19 @@ Those "Some People" are us... those of us who think in excess, or Overthinkers (
 
 <hr />
 
-##### Instead of throwing yourself at it, climb it
+## Instead of throwing yourself at it, climb it
 
-<hr />
-
-###### Notice when you're overthinking
+### Notice when you're overthinking
 
 Awareness is the first step to putting an end to overthinking. Start paying attention to the way you think. When you notice that you're replaying events in your mind over and over, or worrying about things you can't control, recognize and accept that your thoughts aren't productive. Don't wait until your shoulder hurts from having slammed into the wall a few times.
 
-###### Challenge your thoughts (#***acceptthechallenge***)
+### Challenge your thoughts (#***acceptthechallenge***)
 It's super easy to get carried away by negative thoughts. Before you conclude that calling in sick to work is going to get you fired, or that you saw your girl talking to some other guy and picture yourself already wearing two 40kg horns on each side of your forehead, **recognize** that your thoughts may be exaggeratedly negative. We have to learn to recognize and replace our mind's errors before they drive us into a total frenzy.
 
-###### Shift your focus to active problem-solving
+### Shift your focus to active problem-solving
 Talking about your problems isn't helpful, but looking for solutions is. Ask yourself what steps you can take to learn from a mistake or avoid a future problem; instead of asking why something happened, ask yourself what you can do about it.
 
-###### Change the channel
+### Change the channel
 Telling yourself to stop thinking about something can backfire. The more you try to keep the thought from entering your brain, the more likely it is to keep popping up.
 
 > Want to know one of the main reasons you overthink?
@@ -60,6 +58,6 @@ Telling yourself to stop thinking about something can backfire. The more you try
 
 Keeping yourself busy with something is the best way to make the switch. Go to the gym, join a conversation about a completely different topic (butt in if you have to) or work on a project that distracts your mind from a flood of negative thoughts.
 
-###### Schedule time to reflect
+### Schedule time to reflect
 
 It isn't productive to dwell on problems for long periods of time, but a brief reflection is. For example, thinking about how you could do things differently or recognizing the potential pitfalls of a plan can help you do better in the future. Build 20 minutes of "thinking time" into your day-to-day. During this time, you let yourself worry and reflect on whatever you want. Then, when the time is up, move on to something more productive. When you notice you're overthinking outside your scheduled time, remind yourself that you'll think about it later. There's no worse time vampire than thinking. Stand firm on the idea that it will only be for that moment, no more.
