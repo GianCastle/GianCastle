@@ -1,7 +1,10 @@
 import { REPOSITORY_URL } from '@giancastle/ui/sites';
 import { ENTRY_KIND, type EntryId, type EntryKind } from '@/features/catalog/catalog.entries';
+import { FOIL_LIBRARY, FOIL_SECTION_ID } from '@/features/foil/foil.library';
 
 export const HOME_PATH = '/';
+
+export const FOIL_SECTION_PATH = `${HOME_PATH}#${FOIL_SECTION_ID}`;
 
 export const entryPath = (id: EntryId) => `/${id}/`;
 
@@ -18,7 +21,7 @@ const KIT_SOURCE = {
   prefix: 'packages/ui/src',
 };
 const FOIL_SOURCE = {
-  root: 'https://github.com/GianCastle/foil/blob/main/src',
+  root: FOIL_LIBRARY.sourceRoot,
   prefix: 'foil/src',
 };
 

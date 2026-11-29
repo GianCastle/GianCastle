@@ -1,0 +1,83 @@
+---
+import { Card, LinkButton } from '@gco.c/foil';
+import { SITE_COPY } from '@/site.labels';
+import { FOIL_LIBRARY, FOIL_SECTION_ID } from './foil.library';
+
+const copy = SITE_COPY.library;
+---
+
+<section id={FOIL_SECTION_ID} class="library" aria-labelledby="library-title">
+  <Card legend={copy.legend}>
+    <div class="body">
+      <h2 id="library-title" class="heavy name">
+        {FOIL_LIBRARY.name}
+      </h2>
+      <p class="serif-line lede">{copy.lede}</p>
+      <p class="text">{copy.body}</p>
+      <p class="install">
+        <span class="label">{copy.install}</span>
+        <code>{FOIL_LIBRARY.install}</code>
+      </p>
+      <div class="actions">
+        <LinkButton href={FOIL_LIBRARY.repositoryHref}>{copy.repository}</LinkButton>
+        <LinkButton href={FOIL_LIBRARY.packageHref} variant="outline">
+          {copy.package}
+        </LinkButton>
+      </div>
+    </div>
+  </Card>
+</section>
+
+<style>
+  .library {
+    max-width: 68rem;
+    margin-top: clamp(3rem, 7vw, 5rem);
+    scroll-margin-top: 1.5rem;
+  }
+
+  .body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 0.5rem 0 1rem;
+  }
+
+  .name {
+    font-size: clamp(3rem, 9vw, 6rem);
+    color: var(--pink);
+  }
+
+  .lede {
+    max-width: 38ch;
+    font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+    line-height: 1.25;
+  }
+
+  .text {
+    max-width: 60ch;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
+  .install {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.75rem;
+    color: var(--muted);
+  }
+
+  .install code {
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    color: var(--fg);
+    overflow-wrap: anywhere;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+</style>

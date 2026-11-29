@@ -6,11 +6,22 @@ export const SITE_COPY = {
   name: `${AUTHOR.brand} UI`,
   strapline: 'Design language.',
   description:
-    'The design language behind giancastle.com: every color, typeface, shape and component, with the reason it exists.',
+    'The design language behind giancastle.com and Foil, the React library under it. Every color, typeface, shape and component, with the reason it exists.',
   cover: {
     title: 'The start list',
     lede: 'Every piece of the design language, with its number.',
-    legend: 'Orange bands are foundations, teal bands are components, pink bands are Foil pieces.',
+    legend:
+      'Orange bands are foundations, teal bands are brand components, pink bands are pieces of Foil, the library.',
+  },
+  library: {
+    link: 'Foil',
+    legend: 'The library',
+    lede: 'The pink numbers come from Foil, a small React library in plain CSS that I publish on npm.',
+    body: 'The brand kit is built for this site. Foil is the generic layer under it, design tokens and typed React pieces that any product can install. This catalog, giancastle.com and the blog all consume it from the registry.',
+    install: 'Install',
+    repository: 'GitHub',
+    package: 'npm',
+    packageLabel: 'Package',
   },
   nav: {
     label: 'Catalog',

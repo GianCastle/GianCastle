@@ -7,12 +7,15 @@ import CatalogBrand from '@/features/catalog/components/CatalogBrand.astro';
 import EntryCard from '@/features/catalog/components/EntryCard.astro';
 import SitePlate from '@/features/catalog/components/SitePlate.astro';
 import SiteFooter from '@/features/catalog/components/SiteFooter.astro';
+import FoilLibrary from '@/features/foil/FoilLibrary.astro';
 import { listEntries } from '@/features/catalog/catalog.query';
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import { FOIL_SECTION_PATH } from '@/routes';
 import { SITE_COPY } from '@/site.labels';
 
 const entries = listEntries();
 const links = [
+  { label: SITE_COPY.library.link, href: FOIL_SECTION_PATH },
   { label: 'giancastle.com', href: siteHref(SITE.web, LOCALE.en) },
   { label: 'Blog', href: siteHref(SITE.blog, LOCALE.en) },
 ];
@@ -43,6 +46,7 @@ const links = [
         ))}
       </ul>
       <p class="legend">{SITE_COPY.cover.legend}</p>
+      <FoilLibrary />
       <SiteFooter />
     </main>
   </div>

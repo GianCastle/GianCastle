@@ -1,9 +1,11 @@
 ---
 import { getNeighbours } from '../catalog.query';
 import { ENTRY_DEMOS } from '../catalog.demos';
+import { ENTRY_KIND } from '../catalog.entries';
 import type { Entry } from '../catalog.types';
+import { FOIL_LIBRARY } from '@/features/foil/foil.library';
 import EntryLayout from '@/layouts/EntryLayout.astro';
-import { ENTRY_ANCHOR, sourceHref, sourcePath } from '@/routes';
+import { ENTRY_ANCHOR, FOIL_SECTION_PATH, sourceHref, sourcePath } from '@/routes';
 import { SITE_COPY } from '@/site.labels';
 import EntryPager from './EntryPager.astro';
 import PropsTable from './PropsTable.astro';
@@ -16,6 +18,7 @@ const { entry } = Astro.props;
 const { Demo, tone, bleed, showsSections } = ENTRY_DEMOS[entry.id];
 const { previous, next } = getNeighbours(entry.id);
 const anchors = SITE_COPY.anchors;
+const fromLibrary = entry.kind === ENTRY_KIND.foil;
 const sectionIds = [
   ENTRY_ANCHOR.demo,
   ENTRY_ANCHOR.notes,
@@ -71,6 +74,15 @@ const sections = showsSections ? sectionIds.map(id => ({ id, label: anchors[id] 
         <span class="label">{SITE_COPY.nav.source}</span>
         <a href={sourceHref(entry.kind, entry.source)}>
           <code>{sourcePath(entry.kind, entry.source)}</code>
+        </a>
+      </p>
+    )}
+
+    {fromLibrary && (
+      <p class="source">
+        <span class="label">{SITE_COPY.library.packageLabel}</span>
+        <a href={FOIL_SECTION_PATH}>
+          <code>{FOIL_LIBRARY.packageName}</code>
         </a>
       </p>
     )}
