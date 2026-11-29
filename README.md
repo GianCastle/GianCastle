@@ -21,9 +21,6 @@ I'm one engineer and I ship like a team. Ten years building products with React,
 | [How a bike became my design language](https://blog.giancastle.com/en/lenguaje-de-diseno/) | The story behind the look of everything above. |
 | [From charcoal to latte](https://blog.giancastle.com/en/espresso-rancho-arriba/) | How I dialed in a Dominican coffee for a sweet espresso that holds up in a latte. |
 
-#### Working together
-
-I'm open for freelance projects and for a full-time seat as a senior or staff engineer. Tell me what's on your roadmap at [work@giancastle.com](mailto:work@giancastle.com).
 
 Santo Domingo, working remote. Most mornings I'm on the bike before the sun's up.
 
