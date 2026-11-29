@@ -20,7 +20,3 @@ I'm one engineer and I ship like a team. Ten years building products with React,
 
 <a href="https://github.com/GianCastle/FiraMonaco"><img src=".github/readme/card-firamonaco.png" alt="FiraMonaco. Monaco with Fira Code ligatures, patched for Powerline. More than 130 stars." width="49%" /></a>
 <a href="https://github.com/GianCastle/useform"><img src=".github/readme/card-useform.png" alt="useForm. A React hook to manage your forms with magic. On npm as @gco.c/useform." width="49%" /></a>
-
-<img src=".github/readme/head-work.png" alt="Working together" width="320" />
-
-I'm open for freelance projects
