@@ -15,7 +15,7 @@ import {
   type LocaleAlternate,
 } from '@giancastle/ui/locale';
 import { OG_TYPE, type OgType } from '@giancastle/ui/site-head';
-import { AUTHOR, SITE, siteHref } from '@giancastle/ui/sites';
+import { AUTHOR, SITE } from '@giancastle/ui/sites';
 import { SITE_COPY } from '@/site.labels';
 import { DEFAULT_LOCALE } from '@/i18n';
 import { routesFor } from '@/routes';
@@ -40,10 +40,11 @@ const alternate =
 
 const pageTitle = title ? `${title} · ${copy.title}` : copy.title;
 const year = new Date().getFullYear();
+const siteLinks = plateSiteLinks(SITE.blog, locale);
 const navLinks = [
   { label: copy.navBlog, href: routes.home },
   { label: copy.navRss, href: routes.rss },
-  { label: copy.about, href: siteHref(SITE.web, locale) },
+  ...siteLinks,
 ];
 ---
 
@@ -85,7 +86,7 @@ const navLinks = [
     <SectionPlate
       labels={plateLabels(locale)}
       heading={plateHeading(SITE.blog, locale)}
-      links={plateSiteLinks(SITE.blog, locale)}
+      links={siteLinks}
     />
     <main id="content">
       <slot />
