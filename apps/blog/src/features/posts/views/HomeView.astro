@@ -6,7 +6,8 @@ import Kicker from '@giancastle/ui/components/Kicker.astro';
 import Pill from '@giancastle/ui/components/Pill.astro';
 import Poster from '@giancastle/ui/components/Poster.astro';
 import { equivalentPage, otherLocale, type Locale } from '@giancastle/ui/locale';
-import { AUTHOR, SITE, siteHref } from '@giancastle/ui/sites';
+import { plateSiteLinks } from '@giancastle/ui/site-plate';
+import { AUTHOR, SITE } from '@giancastle/ui/sites';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { routesFor } from '@/routes';
 import PostGrid from '../components/PostGrid.astro';
@@ -26,6 +27,7 @@ const copy = POSTS_COPY[locale];
 const routes = routesFor(locale);
 const alternate = equivalentPage(otherLocale(locale), routesFor(otherLocale(locale)).home);
 const posts = await getPublishedPosts(locale);
+const siteLinks = plateSiteLinks(SITE.blog, locale);
 ---
 
 <BaseLayout locale={locale} alternate={alternate} masthead={false}>
@@ -38,7 +40,9 @@ const posts = await getPublishedPosts(locale);
     <Fragment slot="tagline">{site.statement}</Fragment>
     <ActionRow slot="actions">
       <a href={routes.rss}>{site.navRss}</a>
-      <a href={siteHref(SITE.web, locale)}>{site.about}</a>
+      {siteLinks.map(link => (
+        <a href={link.href}>{link.label}</a>
+      ))}
       <Pill href={`#${POSTS_ID}`}>{copy.readPosts}</Pill>
     </ActionRow>
   </Poster>

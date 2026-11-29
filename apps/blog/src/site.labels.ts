@@ -4,7 +4,6 @@ type SiteCopy = {
   title: string;
   description: string;
   statement: string;
-  about: string;
   navBlog: string;
   navRss: string;
   skipToContent: string;
@@ -20,7 +19,6 @@ export const SITE_COPY: Record<Locale, SiteCopy> = {
     title: 'GianCastle',
     description: 'El blog personal de Gian. Un simple hábito, un profundo desahogo.',
     statement: 'Un simple hábito, un profundo desahogo.',
-    about: 'Sobre mi trabajo',
     navBlog: 'Blog',
     navRss: 'RSS',
     skipToContent: 'Saltar al contenido',
@@ -34,7 +32,6 @@ export const SITE_COPY: Record<Locale, SiteCopy> = {
     title: 'GianCastle',
     description: 'Gian’s personal blog. A simple habit, a deep release.',
     statement: 'A simple habit, a deep release.',
-    about: 'About my work',
     navBlog: 'Blog',
     navRss: 'RSS',
     skipToContent: 'Skip to content',
