@@ -23,8 +23,4 @@ I'm one engineer and I ship like a team. Ten years building products with React,
 
 <img src=".github/readme/head-work.png" alt="Working together" width="320" />
 
-I'm open for freelance projects and for a full-time seat as a senior or staff engineer. Tell me what's on your roadmap at [work@giancastle.com](mailto:work@giancastle.com).
-
-Santo Domingo, working remote. Most mornings I'm on the bike before the sun's up.
-
-_Master of my own ship, captain of my own soul._
+I'm open for freelance projects
