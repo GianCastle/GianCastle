@@ -34,6 +34,7 @@ const { hero, nav, proof, value, process, ways, closer } = HOME_CONTENT[locale];
 const { toolbox } = PROFILE_CONTENT[locale];
 const alternate = alternateFor(PAGE.home, locale);
 const sections = HOME_SECTIONS.map(id => ({ id, label: nav.sectionLabels[id] }));
+const siteLinks = plateSiteLinks(SITE.web, locale);
 ---
 
 <BaseLayout locale={locale} alternate={alternate} jsonLd={buildProfileJsonLd(locale)}>
@@ -46,11 +47,14 @@ const sections = HOME_SECTIONS.map(id => ({ id, label: nav.sectionLabels[id] }))
     <ActionRow slot="actions">
       <SocialLinks />
       {hero.cv && <a href={hero.cv.href}>{hero.cv.label}</a>}
+      {siteLinks.map(link => (
+        <a href={link.href}>{link.label}</a>
+      ))}
       <Pill href={hero.cta.href}>{hero.cta.label}</Pill>
     </ActionRow>
   </Poster>
 
-  <SectionPlate sections={sections} labels={nav.labels} links={plateSiteLinks(SITE.web, locale)} />
+  <SectionPlate sections={sections} labels={nav.labels} links={siteLinks} />
 
   <main>
     <Band id={SECTION_ID.proof} tone="contrast" label={proof.label}>
