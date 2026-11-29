@@ -10,5 +10,6 @@
 @media print {
   :root[data-theme] {
     --plain-bg: #fff;
+    --foil-plain-bg: #fff;
   }
 }

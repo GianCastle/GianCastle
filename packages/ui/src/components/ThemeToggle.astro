@@ -1,6 +1,6 @@
 ---
 import { LOCALE, type Locale } from '../locale';
-import { THEME, THEME_ATTRIBUTE, THEME_STORAGE_KEY } from '../theme';
+import { DEFAULT_THEME, THEME, THEME_ATTRIBUTE, THEME_EVENT, THEME_STORAGE_KEY } from '../theme';
 import { UI_COPY } from '../ui.labels';
 
 interface Props {
@@ -12,7 +12,8 @@ const copy = UI_COPY[locale];
 const config = {
   attribute: THEME_ATTRIBUTE,
   storageKey: THEME_STORAGE_KEY,
-  themes: THEME,
+  eventName: THEME_EVENT,
+  fallback: DEFAULT_THEME,
   labels: copy.theme,
   switchLabels: {
     [THEME.dark]: copy.switchTheme(copy.theme[THEME.dark]),
@@ -32,31 +33,21 @@ const config = {
 </button>
 
 <script>
-  const root = document.documentElement;
+  import { createThemeController, oppositeTheme } from '@gco.c/foil/theme';
 
   for (const button of document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]')) {
-    const config = JSON.parse(button.dataset.config ?? '{}');
+    const { labels, switchLabels, ...options } = JSON.parse(button.dataset.config ?? '{}');
+    const controller = createThemeController(options);
     const label = button.querySelector('[data-theme-toggle-label]');
-    const current = () => root.getAttribute(config.attribute) ?? config.themes.dark;
-    const opposite = (theme: string) =>
-      theme === config.themes.dark ? config.themes.light : config.themes.dark;
 
     const render = () => {
-      const theme = current();
-      if (label) label.textContent = config.labels[theme];
-      button.setAttribute('aria-label', config.switchLabels[opposite(theme)]);
+      const theme = controller.get();
+      if (label) label.textContent = labels[theme];
+      button.setAttribute('aria-label', switchLabels[oppositeTheme(theme)]);
     };
 
-    button.addEventListener('click', () => {
-      const next = opposite(current());
-      root.setAttribute(config.attribute, next);
-      try {
-        localStorage.setItem(config.storageKey, next);
-      } catch {}
-      document.dispatchEvent(new CustomEvent('themechange'));
-    });
-
-    document.addEventListener('themechange', render);
+    button.addEventListener('click', () => controller.toggle());
+    controller.subscribe(render);
     render();
   }
 </script>

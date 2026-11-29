@@ -1,24 +1,15 @@
 ---
-import type { HTMLTag } from 'astro/types';
+import { Eyebrow, type EyebrowProps } from '@gco.c/foil';
 import ColorChips from './ColorChips.astro';
 
 interface Props {
-  as?: HTMLTag;
+  as?: EyebrowProps['as'];
 }
 
-const { as: Tag = 'p' } = Astro.props;
+const { as = 'p' } = Astro.props;
 ---
 
-<Tag class="label kicker">
-  <ColorChips />
+<Eyebrow as={as}>
+  <ColorChips slot="marker" />
   <slot />
-</Tag>
-
-<style>
-  .kicker {
-    display: flex;
-    align-items: center;
-    gap: 0.75em;
-    color: var(--accent);
-  }
-</style>
+</Eyebrow>

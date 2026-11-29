@@ -1,0 +1,20 @@
+---
+import { SECTION_SIZE, Section, TONE } from '@gco.c/foil';
+---
+
+<Section tone={TONE.plain} size={SECTION_SIZE.compact}>
+  <p class="label">Plain tone</p>
+  <p class="text">Follows the theme. Light on a light page, dark on a dark one.</p>
+</Section>
+<Section tone={TONE.contrast} size={SECTION_SIZE.compact}>
+  <p class="label">Contrast tone</p>
+  <p class="text">Stays dark in both themes, so the page keeps its rhythm.</p>
+</Section>
+
+<style>
+  .text {
+    max-width: 40ch;
+    margin-top: 0.75rem;
+    font-size: 1.15rem;
+  }
+</style>

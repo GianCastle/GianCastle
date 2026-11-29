@@ -38,6 +38,11 @@ export const FOIL_DOCS: Record<FoilId, EntryDoc> = {
         description: 'Button only. Disables it and sets aria-busy.',
       },
       {
+        name: 'shape',
+        type: "'square' | 'pill'",
+        description: 'Square by default. Pill for a softer, rounder action.',
+      },
+      {
         name: 'href',
         type: 'string',
         required: true,
@@ -215,6 +220,90 @@ export const FOIL_DOCS: Record<FoilId, EntryDoc> = {
         type: 'ReadonlyArray<ReactNode>',
         required: true,
         description: 'The entries, in order.',
+      },
+    ],
+  },
+  [FOIL.section]: {
+    title: 'Section',
+    lede: 'A band of the page that sets its own tone and breathing room.',
+    source: 'react/Section.tsx',
+    notes: [
+      {
+        heading: 'Why it exists',
+        body: 'Every page here is a stack of bands that alternate plain and contrast. The band used to live in the brand kit. It moved to Foil because tone and rhythm are not brand, and now Band in the brand kit is a thin wrapper over this piece.',
+      },
+      {
+        heading: 'Tone',
+        body: 'The contrast tone stays dark in both themes, so a page keeps its rhythm when the theme flips. Everything inside reads the tone tokens and adapts without knowing where it sits.',
+      },
+      {
+        heading: 'Landmarks',
+        body: 'The as prop picks the element, so the same band can be the header, the main or the footer of a page.',
+      },
+    ],
+    props: [
+      { name: 'tone', type: "'plain' | 'contrast'", description: 'Plain by default.' },
+      { name: 'size', type: "'regular' | 'compact'", description: 'How much air above and below.' },
+      {
+        name: 'as',
+        type: "'section' | 'div' | 'header' | 'footer' | 'main' | 'article' | 'aside'",
+        description: 'The element to render.',
+      },
+    ],
+  },
+  [FOIL.eyebrow]: {
+    title: 'Eyebrow',
+    lede: 'The small label that sits above a title and says what kind of thing follows.',
+    source: 'react/Eyebrow.tsx',
+    notes: [
+      {
+        heading: 'Why it exists',
+        body: 'It is the Kicker of the brand kit without the brand. The three color chips are passed in through the marker slot, so Foil keeps the label and the brand keeps its mark.',
+      },
+      {
+        heading: 'Headings',
+        body: 'When the eyebrow is the only heading of a section, render it as the heading with the as prop. Small type can still be the h2.',
+      },
+    ],
+    props: [
+      { name: 'marker', type: 'ReactNode', description: 'Anything to show before the text.' },
+      { name: 'as', type: "'p' | 'span' | 'h1' to 'h6'", description: 'The element to render.' },
+    ],
+  },
+  [FOIL.themeToggle]: {
+    title: 'Theme toggle',
+    lede: 'One button that flips light and dark and remembers the choice.',
+    source: 'core/theme.ts',
+    notes: [
+      {
+        heading: 'Why it exists',
+        body: 'Foil reads data-theme everywhere but had no way to set it. The logic now lives in a small controller with no framework in it. It writes the attribute, saves the choice and tells every listener.',
+      },
+      {
+        heading: 'Two ways in',
+        body: 'The button in the sidebar of this site is plain markup wired to the controller from a script. The one in the demo above is the React piece, hydrated on this page only. Both share one controller contract, so they stay in sync.',
+      },
+      {
+        heading: 'No flash',
+        body: 'themeInitScript returns a tiny inline script for the head that applies the stored theme before the first paint.',
+      },
+    ],
+    props: [
+      {
+        name: 'labels',
+        type: 'Record<Theme, string>',
+        required: true,
+        description: 'The text shown for each theme.',
+      },
+      {
+        name: 'switchLabel',
+        type: '(next: Theme) => string',
+        description: 'The accessible name, built from the theme it will switch to.',
+      },
+      {
+        name: 'options',
+        type: 'ThemeOptions',
+        description: 'Storage key, attribute, event name and fallback theme.',
       },
     ],
   },
