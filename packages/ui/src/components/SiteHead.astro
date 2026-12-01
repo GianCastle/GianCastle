@@ -1,6 +1,6 @@
 ---
 import { OG_LOCALE, type Locale, type LocaleAlternate } from '../locale';
-import { FAVICON_PATH, OG_TYPE, SITEMAP_PATH, type OgType } from '../site-head';
+import { FAVICON_PATH, OG_IMAGE, OG_TYPE, SITEMAP_PATH, type OgType } from '../site-head';
 import type { Theme } from '../theme';
 import HeadAlternates from './HeadAlternates.astro';
 import ThemeScript from './ThemeScript.astro';
@@ -33,6 +33,7 @@ const {
   jsonLd,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const socialImage = image ?? new URL(OG_IMAGE.path, Astro.site);
 ---
 
 <meta charset="utf-8" />
@@ -51,6 +52,15 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 <meta property="og:title" content={ogTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
-{image && <meta property="og:image" content={image} />}
-<meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+<meta property="og:image" content={socialImage} />
+{!image && (
+  <>
+    <meta property="og:image:type" content={OG_IMAGE.type} />
+    <meta property="og:image:width" content={String(OG_IMAGE.width)} />
+    <meta property="og:image:height" content={String(OG_IMAGE.height)} />
+  </>
+)}
+<meta property="og:image:alt" content={ogTitle} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content={socialImage} />
 {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
