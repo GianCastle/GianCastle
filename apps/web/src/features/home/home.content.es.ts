@@ -37,7 +37,7 @@ export const HOME_ES: HomeContent = {
       {
         sector: 'Salud digital',
         number: '8',
-        caption: 'semanas, no 12 meses',
+        caption: 'semanas para un roadmap de 12 meses',
         title: 'Un año de roadmap en 8 semanas',
         body: 'Lideré el rediseño técnico de un backoffice planificado para un año. Lo entregamos en unas 8 semanas, con entrega asistida por IA y una librería de UI propia.',
         color: DECAL_COLOR.teal,
@@ -45,7 +45,7 @@ export const HOME_ES: HomeContent = {
       {
         sector: 'Salud digital',
         number: '72',
-        caption: 'horas, 19 microservicios',
+        caption: 'horas para migrar 19 microservicios',
         title: 'Una migración en tres días',
         body: 'Migré 19 microservicios y renové sus endpoints en 72 horas, con agentes autónomos trabajando a partir de specs que escribí y paridad estricta entre lo viejo y lo nuevo.',
         color: DECAL_COLOR.orange,
@@ -53,7 +53,7 @@ export const HOME_ES: HomeContent = {
       {
         sector: 'Salud digital',
         number: '1',
-        caption: 'grabación entra, una nota clínica sale',
+        caption: 'grabación convertida en nota clínica',
         title: 'Un harness de IA para notas clínicas',
         body: 'Construí el harness de IA que convierte una sesión grabada en audio o video en notas clínicas, dentro de un producto para pacientes y clínicos que cumple con HIPAA.',
         color: DECAL_COLOR.pink,
@@ -62,46 +62,46 @@ export const HOME_ES: HomeContent = {
         sector: 'Streaming',
         number: '3',
         caption: 'feeds que aprenden',
-        title: 'Un sistema de recomendación',
+        title: 'Ranking con espacio para descubrir',
         body: 'Diseñé un motor de ranking que alimenta tres superficies del producto y puntúa cada video con señales de afinidad (a quién sigues) y de visualización (inicio, progreso, finalización y abandono). Encima, una capa de exploración con boost a contenido poco expuesto y estrategias bandit como Thompson sampling equilibra relevancia y descubrimiento.',
         color: DECAL_COLOR.orange,
       },
       {
         sector: 'Streaming',
         number: '2',
-        caption: 'productos, una plataforma',
-        title: 'Dos sistemas que funcionan como uno',
-        body: 'Una app de streaming para la sala y el sistema de publicación que la alimenta: la pantalla de inicio y sus herramientas de programación editorial, reproducción con seguimiento de visualización y un pipeline de moderación desde el espectador hasta una cola de revisión con auditoría.',
+        caption: 'productos construidos a la par',
+        title: 'La app de TV y el sistema que la alimenta',
+        body: 'Construyo los dos lados de un servicio de streaming, la app para la sala y el sistema de publicación que la alimenta: la pantalla de inicio y sus herramientas de programación editorial, reproducción con seguimiento de visualización y un pipeline de moderación desde el espectador hasta una cola de revisión con auditoría.',
         color: DECAL_COLOR.pink,
       },
       {
         sector: 'Streaming',
         number: '24',
-        caption: 'alertas, una IA de guardia',
-        title: 'Un sistema de observabilidad',
-        body: 'Cada error se clasifica, 24 reglas de alerta llegan al chat del equipo y un agente de IA hace el triage de cada una en su hilo: lee la traza y señala al responsable probable antes de que alguien la abra.',
+        caption: 'reglas de alerta con una IA de guardia',
+        title: 'Cada alerta llega con triage',
+        body: 'Conecté 24 reglas de alerta al chat del equipo. Cada error se clasifica y un agente de IA hace el triage de cada alerta en su hilo: lee la traza y señala al responsable probable antes de que alguien la abra.',
         color: DECAL_COLOR.orange,
       },
       {
         sector: 'Streaming',
         number: '4',
-        caption: 'entradas, una sola ingesta',
-        title: 'Un sistema de ingesta de medios',
-        body: 'Subidas multiparte que reintentan, vuelven a firmar partes vencidas y continúan aunque salgas de la página, importación desde nubes y enlaces pegados, y workflows en segundo plano que transcodifican y publican.',
+        caption: 'formas de subir un video',
+        title: 'Subidas que se reanudan solas',
+        body: 'Construí subidas multiparte que reintentan, vuelven a firmar partes vencidas y continúan aunque salgas de la página, importación desde nubes y enlaces pegados, y workflows en segundo plano que transcodifican y publican.',
         color: DECAL_COLOR.teal,
       },
       {
         sector: 'Streaming',
         number: '5',
-        caption: 'categorías de riesgo, cada video auditado',
-        title: 'Un sistema de clearance de derechos',
+        caption: 'categorías de riesgo revisadas en cada video',
+        title: 'Derechos revisados antes de distribuir',
         body: 'Integré clearinghouses que escanean cada video al terminar la ingesta en busca de música y material con derechos de autor. Los hallazgos caen en una línea de tiempo por categoría, un veredicto marcado retiene la distribución y cada decisión, automática o humana, queda en un registro de auditoría.',
         color: DECAL_COLOR.teal,
       },
       {
         sector: 'Comunidad',
         number: '200+',
-        caption: 'developers, una comunidad',
+        caption: 'developers en una comunidad de React',
         title: 'Una comunidad, desde cero',
         body: 'Fuera del trabajo con clientes cofundé una comunidad de React de más de 200 developers y lideré un círculo local de desarrolladores, organizando charlas y mentoreando ingenieros.',
         color: DECAL_COLOR.pink,
@@ -110,7 +110,7 @@ export const HOME_ES: HomeContent = {
   },
   value: {
     label: 'Lo que aporto',
-    statement: ['Los agentes ponen la velocidad.', 'Yo respondo por el resultado.'],
+    statement: ['Entrego con agentes', 'y le pongo mi nombre.'],
     items: [
       {
         verb: 'Construyo',
@@ -134,7 +134,7 @@ export const HOME_ES: HomeContent = {
   },
   process: {
     label: 'Cómo trabajo',
-    headline: { lead: 'Las personas deciden.', accent: 'Los agentes hacen el trabajo.' },
+    headline: { lead: 'Trabajo en cinco etapas,', accent: 'del spec a producción.' },
     finish: 'Lo logramos',
     items: [
       {
@@ -157,20 +157,20 @@ export const HOME_ES: HomeContent = {
       },
       {
         title: 'Verificar',
-        body: 'Los agentes corren las pruebas. Yo confirmo que funciona en el entorno real.',
+        body: 'Los agentes corren las pruebas y yo lo pruebo en el entorno real.',
         tag: 'KM 60 · Agentes y yo',
         owner: STAGE_OWNER.mixed,
       },
       {
         title: 'Revisar',
-        body: 'Leo las decisiones y cómo encajan en tu sistema. No el código repetitivo.',
+        body: 'Leo las decisiones y cómo encajan en tu sistema, y paso rápido por el código repetitivo.',
         tag: 'KM 80 · Yo',
         owner: STAGE_OWNER.person,
       },
     ],
   },
   ways: {
-    label: 'Dos formas de trabajar juntos, una caja de herramientas',
+    label: 'Dos formas de trabajar conmigo',
     toolboxLegend: 'En cualquier caso, esto viene conmigo',
     items: [
       {

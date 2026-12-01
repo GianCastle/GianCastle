@@ -31,13 +31,13 @@ export const HOME_EN: HomeContent = {
     },
   },
   proof: {
-    label: 'Work I’ve shipped, in numbers',
+    label: 'Some of my recent work',
     labels: { turnOver: 'Turn over', turnBack: 'Back to the number' },
     items: [
       {
         sector: 'Healthtech',
         number: '8',
-        caption: 'weeks, not 12 months',
+        caption: 'weeks for a 12-month roadmap',
         title: 'A year of roadmap in 8 weeks',
         body: 'I led the technical redesign of a back-office system planned for a year. We shipped it in about 8 weeks, with AI-assisted delivery and a custom UI library.',
         color: DECAL_COLOR.teal,
@@ -45,7 +45,7 @@ export const HOME_EN: HomeContent = {
       {
         sector: 'Healthtech',
         number: '72',
-        caption: 'hours, 19 microservices',
+        caption: 'hours to migrate 19 microservices',
         title: 'A migration in three days',
         body: 'I migrated 19 microservices and overhauled their endpoints in 72 hours, with autonomous agents working from specs I wrote and strict parity between old and new.',
         color: DECAL_COLOR.orange,
@@ -53,7 +53,7 @@ export const HOME_EN: HomeContent = {
       {
         sector: 'Healthtech',
         number: '1',
-        caption: 'recording in, one clinical note out',
+        caption: 'recording turned into a clinical note',
         title: 'An AI harness for clinical notes',
         body: 'I built the AI service harness that turns a recorded audio or video session into clinical notes, inside a HIPAA-compliant product for patients and clinicians.',
         color: DECAL_COLOR.pink,
@@ -62,46 +62,46 @@ export const HOME_EN: HomeContent = {
         sector: 'Streaming',
         number: '3',
         caption: 'feeds that learn',
-        title: 'A recommendation system',
+        title: 'Ranking with room for discovery',
         body: 'I designed a ranking engine that feeds three product surfaces and scores each video on affinity signals (who you follow) and watch signals (start, progress, completion, abandonment). An exploration layer on top, with a boost for underexposed content and bandit strategies such as Thompson sampling, balances relevance and discovery.',
         color: DECAL_COLOR.orange,
       },
       {
         sector: 'Streaming',
         number: '2',
-        caption: 'products, one platform',
-        title: 'Two systems that work as one',
-        body: 'A streaming app for the living room and the publishing system behind it: the home screen and its editorial programming tools, playback with watch tracking, and a moderation pipeline from the viewer to a review queue with an audit trail.',
+        caption: 'products built side by side',
+        title: 'The TV app and the system behind it',
+        body: 'I build both sides of a streaming service, the living room app and the publishing system behind it: the home screen and its editorial programming tools, playback with watch tracking, and a moderation pipeline from the viewer to a review queue with an audit trail.',
         color: DECAL_COLOR.pink,
       },
       {
         sector: 'Streaming',
         number: '24',
-        caption: 'alerts, an AI on call',
-        title: 'An observability system',
-        body: 'Every error is classified, 24 alert rules route to the team chat, and an AI agent triages each one in its thread, reading the trace and naming the likely owner before a person opens it.',
+        caption: 'alert rules with an AI on call',
+        title: 'Every alert triaged on arrival',
+        body: 'I wired 24 alert rules into the team chat. Every error is classified and an AI agent triages each alert in its thread, reading the trace and naming the likely owner before a person opens it.',
         color: DECAL_COLOR.orange,
       },
       {
         sector: 'Streaming',
         number: '4',
-        caption: 'ways in, one ingest',
-        title: 'A media ingest system',
-        body: 'Multipart uploads that retry, re-sign expired parts and resume after you leave the page, imports from cloud drives and pasted links, and background workflows that transcode and publish.',
+        caption: 'ways to get a video in',
+        title: 'Uploads that resume on their own',
+        body: 'I built multipart uploads that retry, re-sign expired parts and resume after you leave the page, imports from cloud drives and pasted links, and background workflows that transcode and publish.',
         color: DECAL_COLOR.teal,
       },
       {
         sector: 'Streaming',
         number: '5',
-        caption: 'risk categories, every upload audited',
-        title: 'A rights clearance system',
+        caption: 'risk categories checked on every upload',
+        title: 'Rights checked before distribution',
         body: 'I integrated clearinghouses that scan each video once ingest finishes, looking for music and copyrighted material. Findings land on a timeline by category, a flagged verdict holds distribution, and every decision, automatic or human, goes to an audit trail.',
         color: DECAL_COLOR.teal,
       },
       {
         sector: 'Community',
         number: '200+',
-        caption: 'developers, one meetup',
+        caption: 'developers in a React community',
         title: 'A community, built from zero',
         body: 'Outside client work I cofounded a React community of more than 200 developers and led a local developer circle, organizing talks and mentoring engineers.',
         color: DECAL_COLOR.pink,
@@ -110,7 +110,7 @@ export const HOME_EN: HomeContent = {
   },
   value: {
     label: 'What I bring',
-    statement: ['Agents bring the speed.', 'I answer for the result.'],
+    statement: ['I ship with agents', 'and put my name on it.'],
     items: [
       {
         verb: 'Build',
@@ -134,7 +134,7 @@ export const HOME_EN: HomeContent = {
   },
   process: {
     label: 'How I work',
-    headline: { lead: 'People decide.', accent: 'Agents do the work.' },
+    headline: { lead: 'I work in five stages,', accent: 'from spec to production.' },
     finish: 'We made it',
     items: [
       {
@@ -157,20 +157,20 @@ export const HOME_EN: HomeContent = {
       },
       {
         title: 'Verify',
-        body: 'Agents run the checks. I confirm it works in the real environment.',
+        body: 'Agents run the checks and I try it myself in the real environment.',
         tag: 'KM 60 · Agents and me',
         owner: STAGE_OWNER.mixed,
       },
       {
         title: 'Review',
-        body: 'I read the decisions and how they fit your system. Not the boilerplate.',
+        body: 'I read the decisions and how they fit your system, and skim the boilerplate.',
         tag: 'KM 80 · Me',
         owner: STAGE_OWNER.person,
       },
     ],
   },
   ways: {
-    label: 'Two ways to work together, one toolbox',
+    label: 'Two ways to work with me',
     toolboxLegend: 'Either way, this comes with me',
     items: [
       {

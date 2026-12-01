@@ -43,7 +43,10 @@ export const SAMPLE_PLATE_SECTIONS: readonly PlateSection[] = [
   { id: ENTRY_ANCHOR.props, label: SITE_COPY.anchors[ENTRY_ANCHOR.props] },
 ];
 
-export const SAMPLE_HEADLINE = { lead: 'People decide.', accent: 'Agents do the work.' } as const;
+export const SAMPLE_HEADLINE = {
+  lead: 'I work in five stages,',
+  accent: 'from spec to production.',
+} as const;
 
 export const SAMPLE_STAGES: readonly Stage[] = [
   {
