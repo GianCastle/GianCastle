@@ -4,9 +4,9 @@ import type { ProfileContent } from './profile.types';
 export const PROFILE_EN: ProfileContent = {
   profile: {
     role: 'Senior Product Engineer',
-    focus: 'Product engineering with AI-multiplied delivery',
+    focus: 'Product engineering with AI-assisted delivery',
     description:
-      'Giancarlos Castillo is a senior product engineer with 10+ years of experience who uses AI agents to ship in weeks what teams plan for a year, and builds the workflows and harnesses that let a whole team do the same.',
+      'Giancarlos Castillo is a senior product engineer with 10+ years of experience who builds products with AI agents and answers for what ships, and sets up the workflows and harnesses a team keeps using afterwards.',
     knowsAbout: [
       'Product engineering',
       'AI engineering',

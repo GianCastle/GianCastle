@@ -12,10 +12,10 @@ export const HOME_EN: HomeContent = {
   hero: {
     heading: `${AUTHOR.name}, senior product engineer`,
     sticker: AUTHOR.name,
-    role: 'Senior Product Engineer.',
-    tagline: 'I use AI to ship in weeks what teams plan for a year.',
+    role: 'Senior Product/Software Engineer',
+    tagline: '10+ years taking products to production, now with AI agents.',
     cv: CV_PUBLISHED ? { label: 'CV', href: pagePath(PAGE.cv, locale) } : undefined,
-    cta: { label: 'See the proof', href: sectionHref(SECTION_ID.proof, locale) },
+    cta: { label: 'See the work', href: sectionHref(SECTION_ID.proof, locale) },
   },
   nav: {
     labels: {
@@ -31,7 +31,7 @@ export const HOME_EN: HomeContent = {
     },
   },
   proof: {
-    label: 'My results, race after race',
+    label: 'Work I’ve shipped, in numbers',
     labels: { turnOver: 'Turn over', turnBack: 'Back to the number' },
     items: [
       {
@@ -110,7 +110,7 @@ export const HOME_EN: HomeContent = {
   },
   value: {
     label: 'What I bring',
-    statement: ['I’m one engineer.', 'I ship like a team.'],
+    statement: ['Agents bring the speed.', 'I answer for the result.'],
     items: [
       {
         verb: 'Build',
@@ -119,16 +119,16 @@ export const HOME_EN: HomeContent = {
         body: 'I’ve spent ten years building products with React, TypeScript, Node and AWS, with .NET and PHP along the way and Python lately. I own a feature from the spec to production.',
       },
       {
-        verb: 'Multiply',
+        verb: 'Speed up',
         rest: 'delivery with AI',
         color: DECAL_COLOR.teal,
-        body: 'I run coding agents on real work every day. My specs, parallel tasks and review gates keep the speed from lowering the bar.',
+        body: 'I run coding agents on real work every day. Specs, parallel tasks and review gates keep the speed from lowering the bar.',
       },
       {
         verb: 'Leave',
         rest: 'a workflow behind',
         color: DECAL_COLOR.pink,
-        body: 'I build the harness around Claude Code, Cursor, Codex, Devin, Amp, OpenCode, you name it: project rules, skills, MCP servers. Your engineers keep shipping this way if I’m gone.',
+        body: 'I build the harness around Claude Code, Cursor, Codex, Devin, Amp, OpenCode, you name it: project rules, skills, MCP servers. Your engineers keep working this way after I leave.',
       },
     ],
   },
@@ -183,7 +183,7 @@ export const HOME_EN: HomeContent = {
       {
         tag: 'Full-time role',
         title: 'Hire me',
-        body: 'A permanent seat on your team. I join as a senior or staff engineer and ship product from day one.',
+        body: 'A permanent seat on your team. I join as a senior or staff engineer and work alongside your team.',
         cta: CV_PUBLISHED
           ? { label: 'Download CV', href: CV_PDF_PATH[locale], download: true }
           : { label: 'Email me', href: CONTACT_HREF },

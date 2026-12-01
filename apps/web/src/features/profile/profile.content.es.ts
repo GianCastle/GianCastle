@@ -4,9 +4,9 @@ import type { ProfileContent } from './profile.types';
 export const PROFILE_ES: ProfileContent = {
   profile: {
     role: 'Senior Product Engineer',
-    focus: 'Ingeniería de producto con entrega multiplicada por IA',
+    focus: 'Ingeniería de producto con entrega asistida por IA',
     description:
-      'Giancarlos Castillo es un senior product engineer con más de 10 años de experiencia que usa agentes de IA para entregar en semanas lo que los equipos planifican para un año, y construye los flujos de trabajo y harnesses que permiten a todo un equipo hacer lo mismo.',
+      'Giancarlos Castillo es un senior product engineer con más de 10 años de experiencia que construye productos con agentes de IA y responde por lo que se entrega, y monta los flujos de trabajo y harnesses que el equipo sigue usando después.',
     knowsAbout: [
       'Ingeniería de producto',
       'Ingeniería de IA',
