@@ -13,9 +13,9 @@ export const HOME_ES: HomeContent = {
     heading: `${AUTHOR.name}, senior product engineer`,
     sticker: AUTHOR.name,
     role: 'Senior Product Engineer.',
-    tagline: 'Uso IA para entregar en semanas lo que los equipos planifican para un año.',
+    tagline: 'Más de 10 años llevando productos a producción, hoy con agentes de IA.',
     cv: CV_PUBLISHED ? { label: 'CV', href: pagePath(PAGE.cv, locale) } : undefined,
-    cta: { label: 'Ver las pruebas', href: sectionHref(SECTION_ID.proof, locale) },
+    cta: { label: 'Ver el trabajo', href: sectionHref(SECTION_ID.proof, locale) },
   },
   nav: {
     labels: {
@@ -31,7 +31,7 @@ export const HOME_ES: HomeContent = {
     },
   },
   proof: {
-    label: 'Mis resultados, carrera tras carrera',
+    label: 'Trabajo entregado, en números',
     labels: { turnOver: 'Voltear', turnBack: 'Volver al número' },
     items: [
       {
@@ -110,7 +110,7 @@ export const HOME_ES: HomeContent = {
   },
   value: {
     label: 'Lo que aporto',
-    statement: ['Soy un ingeniero.', 'Entrego como un equipo.'],
+    statement: ['Los agentes ponen la velocidad.', 'Yo respondo por el resultado.'],
     items: [
       {
         verb: 'Construyo',
@@ -119,16 +119,16 @@ export const HOME_ES: HomeContent = {
         body: 'Llevo diez años construyendo productos con React, TypeScript, Node y AWS, con .NET y PHP en el camino y Python últimamente. Me hago cargo de una funcionalidad desde el spec hasta producción.',
       },
       {
-        verb: 'Multiplico',
+        verb: 'Acelero',
         rest: 'la entrega con IA',
         color: DECAL_COLOR.teal,
-        body: 'Uso agentes de código en trabajo real todos los días. Mis specs, las tareas en paralelo y los puntos de revisión evitan que la velocidad baje el estándar.',
+        body: 'Uso agentes de código en trabajo real todos los días. Los specs, las tareas en paralelo y los puntos de revisión evitan que la velocidad baje el estándar.',
       },
       {
         verb: 'Dejo',
         rest: 'un flujo que tu equipo conserva',
         color: DECAL_COLOR.pink,
-        body: 'Construyo el harness alrededor de Claude Code, Cursor, Codex, Devin, Amp, OpenCode, el que uses: reglas del proyecto, skills y servidores MCP. Tus ingenieros siguen entregando así si me voy.',
+        body: 'Construyo el harness alrededor de Claude Code, Cursor, Codex, Devin, Amp, OpenCode, el que uses: reglas del proyecto, skills y servidores MCP. Tus ingenieros siguen trabajando así cuando me vaya.',
       },
     ],
   },
@@ -183,7 +183,7 @@ export const HOME_ES: HomeContent = {
       {
         tag: 'Puesto a tiempo completo',
         title: 'Contrátame',
-        body: 'Un puesto fijo en tu equipo. Me integro como ingeniero senior o staff y entrego producto desde el primer día.',
+        body: 'Un puesto fijo en tu equipo. Me integro como ingeniero senior o staff y trabajo junto a tu equipo.',
         cta: CV_PUBLISHED
           ? { label: 'Descargar CV', href: CV_PDF_PATH[locale], download: true }
           : { label: 'Escríbeme', href: CONTACT_HREF },
