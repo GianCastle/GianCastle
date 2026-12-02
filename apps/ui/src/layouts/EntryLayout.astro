@@ -18,7 +18,7 @@ const { title, description, current, sections } = Astro.props;
 ---
 
 <BaseLayout title={title} description={description}>
-  <div class="shell" data-tone={TONE.contrast}>
+  <div class="shell" data-tone={TONE.plain}>
     <SitePlate sections={sections} />
     <CatalogNav current={current} />
     <main class="content">
