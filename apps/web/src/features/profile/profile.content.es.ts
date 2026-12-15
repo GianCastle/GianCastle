@@ -3,17 +3,16 @@ import type { ProfileContent } from './profile.types';
 
 export const PROFILE_ES: ProfileContent = {
   profile: {
-    role: 'Senior Product Engineer',
-    focus: 'Ingeniería de producto con entrega asistida por IA',
+    role: 'Ingeniero de software senior',
+    focus: 'Software a la medida para empresas, desde la primera idea hasta el lanzamiento',
     description:
-      'Giancarlos Castillo es un senior product engineer con más de 10 años de experiencia que construye productos con agentes de IA y responde por lo que se entrega, y monta los flujos de trabajo y harnesses que el equipo sigue usando después.',
+      'Giancarlos Castillo es un ingeniero de software senior con más de 10 años de experiencia que diseña y construye software para empresas, desde la primera idea hasta el lanzamiento, en proyectos a precio fijo o como líder técnico por mes.',
     knowsAbout: [
+      'Desarrollo de software a la medida',
       'Ingeniería de producto',
-      'Ingeniería de IA',
-      'Diseño de flujos de trabajo con agentes',
-      'Ingeniería de harnesses para agentes',
-      'Desarrollo guiado por specs',
-      'Model Context Protocol',
+      'Aplicaciones web',
+      'Liderazgo técnico',
+      'Migración de sistemas',
       'React',
       'Next.js',
       'TypeScript',

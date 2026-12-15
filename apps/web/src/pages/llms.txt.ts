@@ -8,7 +8,7 @@ import { DEFAULT_LOCALE } from '@/i18n';
 import { CV_PDF_PATH, CV_PUBLISHED, PAGE, pagePath } from '@/routes';
 
 const { proof, value, process, ways } = HOME_CONTENT[DEFAULT_LOCALE];
-const { profile, toolbox } = PROFILE_CONTENT[DEFAULT_LOCALE];
+const { profile } = PROFILE_CONTENT[DEFAULT_LOCALE];
 
 const absolute = (path: string) => new URL(path, SITES.web).href;
 
@@ -42,12 +42,8 @@ const buildLlmsTxt = () =>
       ways.label,
       ways.items.map(item => `- **${item.title}**: ${item.body}`),
     ),
-    ...section(
-      toolbox.label,
-      toolbox.groups.map(group => `- **${group.name}**: ${group.items.join(', ')}`),
-    ),
     ...section('Links', [
-      `- [Home](${absolute(pagePath(PAGE.home, LOCALE.en))}): proof, what you get, process and ways to work together`,
+      `- [Home](${absolute(pagePath(PAGE.home, LOCALE.en))}): delivered work, services, process and ways to start`,
       `- [Home in Spanish](${absolute(pagePath(PAGE.home, LOCALE.es))})`,
       ...(CV_PUBLISHED
         ? [
