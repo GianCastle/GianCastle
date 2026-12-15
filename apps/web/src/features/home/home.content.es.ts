@@ -17,8 +17,7 @@ export const HOME_ES: HomeContent = {
   hero: {
     heading: `${AUTHOR.name}, software para empresas en crecimiento`,
     role: 'Software hecho para tu negocio',
-    tagline:
-      'Convierto metas de negocio en productos que funcionan, desde la primera idea hasta el lanzamiento.',
+    tagline: 'Convierto metas de negocio en productos que funcionan.',
     highlights: [
       { text: 'metas de negocio', color: DECAL_COLOR.orange },
       { text: 'productos que funcionan', color: DECAL_COLOR.teal },

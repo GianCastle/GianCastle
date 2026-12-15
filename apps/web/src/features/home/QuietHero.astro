@@ -113,6 +113,7 @@ const parts = highlights.reduce<Part[]>(
   .pitch {
     display: flex;
     flex: 1 1 34rem;
+    min-width: 0;
     flex-direction: column;
     gap: 1.5rem;
     max-width: 50rem;
@@ -138,8 +139,8 @@ const parts = highlights.reduce<Part[]>(
   }
 
   .art {
-    flex: 1 1 22rem;
-    max-width: 32rem;
+    flex: 0 1 clamp(16rem, 34vw, 32rem);
+    min-width: 0;
     margin-left: auto;
   }
 
