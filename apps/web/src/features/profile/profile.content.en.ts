@@ -3,17 +3,16 @@ import type { ProfileContent } from './profile.types';
 
 export const PROFILE_EN: ProfileContent = {
   profile: {
-    role: 'Senior Product Engineer',
-    focus: 'Product engineering with AI-assisted delivery',
+    role: 'Senior Software Engineer',
+    focus: 'Custom software for companies, from the first idea to launch',
     description:
-      'Giancarlos Castillo is a senior product engineer with 10+ years of experience who builds products with AI agents and answers for what ships, and sets up the workflows and harnesses a team keeps using afterwards.',
+      'Giancarlos Castillo is a senior software engineer with 10+ years of experience who designs and builds software for companies, from the first idea to launch, as fixed-price projects or as a tech lead by the month.',
     knowsAbout: [
+      'Custom software development',
       'Product engineering',
-      'AI engineering',
-      'Agentic workflow design',
-      'Agent harness engineering',
-      'Spec-driven development',
-      'Model Context Protocol',
+      'Web applications',
+      'Technical leadership',
+      'System migrations',
       'React',
       'Next.js',
       'TypeScript',
