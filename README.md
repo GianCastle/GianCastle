@@ -1,6 +1,8 @@
-<a href="https://giancastle.com"><img src=".github/readme/banner.png" alt="@GianCastle. Giancarlos Castillo, Senior Product Engineer. I use AI to ship in weeks what teams plan for a year." width="100%" /></a>
+<a href="https://giancastle.com"><img src=".github/readme/banner.png" alt="giancastle. Software built for your business. I turn business goals into working products." width="100%" /></a>
 
-I'm one engineer and I ship like a team. Ten years building products with React, TypeScript, Node and AWS, and these days I run coding agents on real work every day. People decide. Agents do the work.
+I design and build software for companies, from the first idea to launch. I work on fixed-price projects or join by the month as a tech lead. Ten years building products with React, TypeScript, Node and AWS, based in Santo Domingo.
+
+Have something to build? Write to [work@giancastle.com](mailto:work@giancastle.com) or start at [giancastle.com](https://giancastle.com). También en [español](https://giancastle.com/es/).
 
 [![giancastle.com](https://img.shields.io/badge/giancastle.com-E6EFF3?style=flat-square)](https://giancastle.com)
 [![Blog](https://img.shields.io/badge/Blog-F47B20?style=flat-square)](https://blog.giancastle.com/en/)
