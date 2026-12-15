@@ -30,9 +30,11 @@ const tiltFor = (index: number) => {
           {item.title}
         </Heavy>
         <p class="body">{item.body}</p>
-        <Pill href={item.cta.href} download={item.cta.download ?? false}>
-          {item.cta.label}
-        </Pill>
+        <div class="action">
+          <Pill href={item.cta.href} download={item.cta.download ?? false}>
+            {item.cta.label}
+          </Pill>
+        </div>
       </div>
     </Sticker>
   ))}
@@ -53,6 +55,11 @@ const tiltFor = (index: number) => {
     flex-direction: column;
     align-items: flex-start;
     gap: 1.25rem;
+    height: 100%;
+  }
+
+  .action {
+    margin-top: auto;
   }
 
   .tag {

@@ -1,0 +1,183 @@
+---
+import Decal from '@giancastle/ui/components/Decal.astro';
+import { DECAL_COLOR, DECAL_SHAPE, type DecalColor, type DecalShape } from '@giancastle/ui/decals';
+
+const GRID = 12;
+const HOLD_SHARE = 0.72;
+const CYCLE_SECONDS = 18;
+
+const PIECES = [
+  { id: 'body', shape: DECAL_SHAPE.square, color: DECAL_COLOR.orange },
+  { id: 'peak', shape: DECAL_SHAPE.triangle, color: DECAL_COLOR.teal },
+  { id: 'block', shape: DECAL_SHAPE.square, color: DECAL_COLOR.pink },
+  { id: 'wedge', shape: DECAL_SHAPE.triangle, color: DECAL_COLOR.pink },
+  { id: 'chip', shape: DECAL_SHAPE.square, color: DECAL_COLOR.teal },
+  { id: 'spark', shape: DECAL_SHAPE.triangle, color: DECAL_COLOR.orange },
+  { id: 'tile', shape: DECAL_SHAPE.square, color: DECAL_COLOR.teal },
+  { id: 'arrowA', shape: DECAL_SHAPE.chevron },
+  { id: 'arrowB', shape: DECAL_SHAPE.chevron },
+  { id: 'arrowC', shape: DECAL_SHAPE.chevron },
+  { id: 'barA', shape: DECAL_SHAPE.dash },
+  { id: 'barB', shape: DECAL_SHAPE.dash },
+  { id: 'barC', shape: DECAL_SHAPE.dash },
+  { id: 'barD', shape: DECAL_SHAPE.dash },
+  { id: 'inkA', shape: DECAL_SHAPE.triangle },
+  { id: 'inkB', shape: DECAL_SHAPE.triangle },
+] as const satisfies readonly { id: string; shape: DecalShape; color?: DecalColor }[];
+
+type PieceId = (typeof PIECES)[number]['id'];
+type Pose = readonly [x: number, y: number, size: number, rotate: number];
+type Figure = Record<PieceId, Pose>;
+
+const FIGURES: readonly Figure[] = [
+  {
+    body: [1.2, 1.4, 4.6, -8],
+    peak: [6.2, 0.4, 3.4, 18],
+    block: [7.6, 5.6, 2.8, 10],
+    wedge: [2.6, 7.6, 2.2, 160],
+    chip: [0.4, 6.6, 1, 0],
+    spark: [10, 3, 1.2, -24],
+    tile: [5.6, 9.4, 1.2, 20],
+    arrowA: [4.2, 5.4, 1, -8],
+    arrowB: [5.1, 5.27, 1, -8],
+    arrowC: [6, 5.14, 1, -8],
+    barA: [7.3, 4.7, 1.1, -8],
+    barB: [7.8, 4.63, 1.1, -8],
+    barC: [8.3, 4.56, 1.1, -8],
+    barD: [8.8, 4.49, 1.1, -8],
+    inkA: [9.8, 8.8, 1.2, 30],
+    inkB: [4.4, 0.3, 0.9, -20],
+  },
+  {
+    body: [3, 5, 6, 0],
+    peak: [5.2, 1.9, 1.6, 0],
+    block: [5.2, 3.4, 1.6, 0],
+    wedge: [1.2, 9.4, 1.6, 0],
+    chip: [3, 3.4, 1.6, 0],
+    spark: [9.2, 9.4, 1.6, 0],
+    tile: [7.4, 3.4, 1.6, 0],
+    arrowA: [3.7, 6, 1, -90],
+    arrowB: [5.5, 6, 1, -90],
+    arrowC: [7.3, 6, 1, -90],
+    barA: [4.15, 9.5, 1.3, 0],
+    barB: [4.95, 9.5, 1.3, 0],
+    barC: [5.75, 9.5, 1.3, 0],
+    barD: [6.55, 9.5, 1.3, 0],
+    inkA: [3, 1.9, 1.6, 0],
+    inkB: [7.4, 1.9, 1.6, 0],
+  },
+  {
+    body: [4.5, 3.8, 3, 0],
+    peak: [4.5, 0.8, 3, 0],
+    block: [5.25, 7.2, 1.5, 45],
+    wedge: [3, 5.3, 1.5, 0],
+    chip: [4.5, 9.1, 1, 20],
+    spark: [7.5, 5.3, 1.5, 0],
+    tile: [6.6, 9.5, 0.8, -15],
+    arrowA: [9.2, 1.6, 1, -90],
+    arrowB: [9.2, 2.8, 1, -90],
+    arrowC: [9.2, 4, 1, -90],
+    barA: [1.2, 2.6, 1.2, 0],
+    barB: [1.7, 4, 1.2, 0],
+    barC: [1.2, 5.4, 1.2, 0],
+    barD: [1.7, 6.8, 1.2, 0],
+    inkA: [5.5, 0.4, 1, 0],
+    inkB: [5.5, 8.7, 1, 180],
+  },
+  {
+    body: [3.5, 5.5, 5, 0],
+    peak: [3, 0.5, 6, 0],
+    block: [5.2, 8.9, 1.6, 0],
+    wedge: [1.3, 8.9, 1.6, 0],
+    chip: [4.1, 6.9, 1.1, 0],
+    spark: [9.1, 8.9, 1.6, 0],
+    tile: [6.8, 6.9, 1.1, 0],
+    arrowA: [8.7, 0.4, 0.9, -90],
+    arrowB: [8.7, 1.5, 0.9, -90],
+    arrowC: [8.7, 2.6, 0.9, -90],
+    barA: [4.3, 4.3, 1.1, 0],
+    barB: [5.1, 4.3, 1.1, 0],
+    barC: [5.9, 4.3, 1.1, 0],
+    barD: [6.7, 4.3, 1.1, 0],
+    inkA: [1.55, 7.9, 1.1, 0],
+    inkB: [9.35, 7.9, 1.1, 0],
+  },
+];
+
+const share = (units: number) => `${(units / GRID) * 100}%`;
+const poseCss = ([x, y, size, rotate]: Pose) =>
+  `left:${share(x)};top:${share(y)};width:${share(size)};rotate:${rotate}deg`;
+
+const step = 100 / FIGURES.length;
+const keyframes = PIECES.map(piece => {
+  const stops = FIGURES.flatMap((figure, index) => {
+    const pose = poseCss(figure[piece.id]);
+    const start = (index * step).toFixed(2);
+    const hold = (index * step + step * HOLD_SHARE).toFixed(2);
+    return [`${start}%,${hold}%{${pose}}`];
+  });
+  const first = FIGURES[0];
+  const closing = first ? `100%{${poseCss(first[piece.id])}}` : '';
+  return `@keyframes figure-${piece.id}{${stops.join('')}${closing}}`;
+}).join('');
+
+const restPose = FIGURES[1] ?? FIGURES[0];
+---
+
+<div class="figures" aria-hidden="true" style={`--cycle:${CYCLE_SECONDS}s`}>
+  <div class="halftone"></div>
+  {PIECES.map(piece => (
+    <span
+      class="piece"
+      style={`${restPose ? poseCss(restPose[piece.id]) : ''};animation-name:figure-${piece.id}`}
+    >
+      <Decal shape={piece.shape} color={'color' in piece ? piece.color : undefined} size="100%" />
+    </span>
+  ))}
+</div>
+<style is:inline set:html={keyframes}></style>
+
+<style>
+  .figures {
+    position: relative;
+    color: var(--fg);
+    width: 100%;
+    aspect-ratio: 1;
+  }
+
+  .halftone {
+    position: absolute;
+    inset: 6%;
+    background: var(--teal);
+    opacity: 0.5;
+    -webkit-mask-image:
+      radial-gradient(circle, #000 38%, transparent 40%),
+      radial-gradient(ellipse at center, #000 10%, transparent 68%);
+    -webkit-mask-size:
+      10px 10px,
+      100% 100%;
+    -webkit-mask-composite: source-in;
+    mask-image:
+      radial-gradient(circle, #000 38%, transparent 40%),
+      radial-gradient(ellipse at center, #000 10%, transparent 68%);
+    mask-size:
+      10px 10px,
+      100% 100%;
+    mask-composite: intersect;
+  }
+
+  .piece {
+    position: absolute;
+    display: grid;
+    aspect-ratio: 1;
+    animation-duration: var(--cycle);
+    animation-timing-function: cubic-bezier(0.7, 0, 0.2, 1);
+    animation-iteration-count: infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .piece {
+      animation: none;
+    }
+  }
+</style>

@@ -8,7 +8,6 @@ import Kicker from '@giancastle/ui/components/Kicker.astro';
 import OfferList from '@giancastle/ui/components/OfferList.astro';
 import PatternStrip from '@giancastle/ui/components/PatternStrip.astro';
 import Pill from '@giancastle/ui/components/Pill.astro';
-import Poster from '@giancastle/ui/components/Poster.astro';
 import SlantBars from '@giancastle/ui/components/SlantBars.astro';
 import SocialLinks from '@giancastle/ui/components/SocialLinks.astro';
 import RaceNumbers from '@giancastle/ui/components/RaceNumbers.astro';
@@ -17,42 +16,43 @@ import VerbList from '@giancastle/ui/components/VerbList.astro';
 import StageProfile from '@giancastle/ui/components/StageProfile.astro';
 import type { Locale } from '@giancastle/ui/locale';
 import { plateSiteLinks } from '@giancastle/ui/site-plate';
-import { AUTHOR, SITE } from '@giancastle/ui/sites';
-import { PROFILE_CONTENT } from '@/features/profile/profile.content';
+import { SITE } from '@giancastle/ui/sites';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { buildProfileJsonLd } from '@/lib/seo/profile.jsonld';
 import { HOME_SECTIONS, PAGE, SECTION_ID, alternateFor } from '@/routes';
 import { HOME_CONTENT } from './home.content';
-import OfferToolbox from './OfferToolbox.astro';
+import QuietHero from './QuietHero.astro';
 
 interface Props {
   locale: Locale;
 }
 
 const { locale } = Astro.props;
-const { hero, nav, proof, value, process, ways, closer } = HOME_CONTENT[locale];
-const { toolbox } = PROFILE_CONTENT[locale];
+const { meta, hero, nav, proof, value, process, ways, closer } = HOME_CONTENT[locale];
 const alternate = alternateFor(PAGE.home, locale);
 const sections = HOME_SECTIONS.map(id => ({ id, label: nav.sectionLabels[id] }));
 const siteLinks = plateSiteLinks(SITE.web, locale);
 ---
 
-<BaseLayout locale={locale} alternate={alternate} jsonLd={buildProfileJsonLd(locale)}>
-  <Poster lines={AUTHOR.wordmarkLines} sticker={hero.sticker} heading={hero.heading}>
+<BaseLayout
+  locale={locale}
+  alternate={alternate}
+  fullTitle={meta.title}
+  description={meta.description}
+  jsonLd={buildProfileJsonLd(locale)}
+>
+  <QuietHero
+    heading={hero.heading}
+    role={hero.role}
+    tagline={hero.tagline}
+    highlights={hero.highlights}
+  >
     <Controls slot="corner" locale={locale} alternate={alternate} />
-    <Fragment slot="tagline">
-      <span class="serif-line mb-2 block text-[1.2em] leading-none">{hero.role}</span>
-      {hero.tagline}
-    </Fragment>
     <ActionRow slot="actions">
-      <SocialLinks />
-      {hero.cv && <a href={hero.cv.href}>{hero.cv.label}</a>}
-      {siteLinks.map(link => (
-        <a href={link.href}>{link.label}</a>
-      ))}
       <Pill href={hero.cta.href}>{hero.cta.label}</Pill>
+      <SocialLinks />
     </ActionRow>
-  </Poster>
+  </QuietHero>
 
   <SectionPlate sections={sections} labels={nav.labels} links={siteLinks} />
 
@@ -89,7 +89,6 @@ const siteLinks = plateSiteLinks(SITE.web, locale);
     <Band id={SECTION_ID.ways} label={ways.label}>
       <Kicker as="h2">{ways.label}</Kicker>
       <OfferList items={ways.items} flat />
-      <OfferToolbox legend={ways.toolboxLegend} groups={toolbox.groups} />
     </Band>
   </main>
 

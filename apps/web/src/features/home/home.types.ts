@@ -7,7 +7,14 @@ import type { Stage } from '@giancastle/ui/stages';
 type Cta = { label: string; href: string; download?: boolean };
 
 export type HomeContent = {
-  hero: { heading: string; sticker: string; role: string; tagline: string; cv?: Cta; cta: Cta };
+  meta: { title: string; description: string };
+  hero: {
+    heading: string;
+    role: string;
+    tagline: string;
+    highlights: readonly { text: string; color: DecalColor }[];
+    cta: Cta;
+  };
   nav: { labels: Required<PlateLabels>; sectionLabels: Record<SectionId, string> };
   proof: { label: string; labels: RaceNumberLabels; items: readonly RaceNumber[] };
   value: {
@@ -23,7 +30,6 @@ export type HomeContent = {
   };
   ways: {
     label: string;
-    toolboxLegend: string;
     items: readonly { tag: string; title: string; body: string; featured?: boolean; cta: Cta }[];
   };
   closer: { title: string; tagline: string; blog: Cta; cv?: Cta; note: string; colophon: string };

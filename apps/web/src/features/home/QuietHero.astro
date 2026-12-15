@@ -1,0 +1,176 @@
+---
+import CastleMark from '@giancastle/ui/components/CastleMark.astro';
+import PatternStrip from '@giancastle/ui/components/PatternStrip.astro';
+import type { DecalColor } from '@giancastle/ui/decals';
+import { AUTHOR } from '@giancastle/ui/sites';
+import HeroFigures from './HeroFigures.astro';
+
+interface Props {
+  heading: string;
+  role: string;
+  tagline: string;
+  highlights?: readonly { text: string; color: DecalColor }[];
+}
+
+const { heading, role, tagline, highlights = [] } = Astro.props;
+const wordmark = AUTHOR.brand.toLowerCase();
+
+type Part = { text: string; color?: DecalColor };
+
+const parts = highlights.reduce<Part[]>(
+  (acc, highlight) =>
+    acc.flatMap(part => {
+      if (part.color || !part.text.includes(highlight.text)) return [part];
+      const [before, after] = part.text.split(highlight.text);
+      return [{ text: before ?? '' }, highlight, { text: after ?? '' }];
+    }),
+  [{ text: tagline }],
+);
+---
+
+<header class="quiet">
+  <div class="inner">
+    <div class="bar">
+      <a class="logo" href="#top" aria-label={AUTHOR.brand}>
+        <span class="name">{wordmark}</span>
+        <span class="rook">
+          <CastleMark id="quiet-gate" />
+        </span>
+      </a>
+      <slot name="corner" />
+    </div>
+    <div class="stage">
+      <div class="pitch">
+        <h1 class="sr-only">{heading}</h1>
+        <p class="serif-line role">{role}</p>
+        <p class="claim">
+          {parts.map(part =>
+            part.color ? (
+              <span class="hit" data-decal={part.color}>
+                {part.text}
+              </span>
+            ) : (
+              part.text
+            ),
+          )}
+        </p>
+        <slot name="actions" />
+      </div>
+      <div class="art">
+        <HeroFigures />
+      </div>
+    </div>
+  </div>
+  <PatternStrip />
+</header>
+
+<style>
+  .quiet {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+
+  .inner {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: clamp(1rem, 3vh, 1.75rem) var(--gutter) clamp(1.25rem, 4vh, 2.5rem);
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .logo {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.14em;
+    font-family: var(--font-sans);
+    font-weight: 800;
+    font-size: clamp(1.5rem, 2.4vw, 2.1rem);
+    letter-spacing: -0.04em;
+    color: var(--fg);
+    text-decoration: none;
+  }
+
+  .rook {
+    display: inline-flex;
+    width: 0.62em;
+    color: var(--orange);
+  }
+
+  .stage {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 4rem);
+  }
+
+  .pitch {
+    display: flex;
+    flex: 1 1 34rem;
+    min-width: 0;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 50rem;
+  }
+
+  .role {
+    margin: 0;
+    font-size: clamp(1.25rem, 2.2vw, 1.9rem);
+  }
+
+  .claim {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-weight: 800;
+    font-size: clamp(2.5rem, 5.6vw, 5.25rem);
+    line-height: 1;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  .hit {
+    color: var(--decal-tint);
+  }
+
+  .art {
+    flex: 0 1 clamp(16rem, 34vw, 32rem);
+    min-width: 0;
+    margin-left: auto;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 860px) {
+    .stage {
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: center;
+      gap: 1.25rem;
+      padding-block: 1.5rem;
+    }
+
+    .pitch {
+      flex: none;
+    }
+
+    .art {
+      order: -1;
+      flex: none;
+      width: min(62vw, 34dvh, 17rem);
+      margin-inline: auto;
+    }
+  }
+</style>
