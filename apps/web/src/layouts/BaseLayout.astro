@@ -13,15 +13,25 @@ interface Props {
   locale?: Locale;
   alternate?: LocaleAlternate;
   title?: string;
+  fullTitle?: string;
+  description?: string;
   forceTheme?: Theme;
   jsonLd?: Record<string, unknown>;
 }
 
-const { locale = DEFAULT_LOCALE, alternate, title, forceTheme, jsonLd } = Astro.props;
+const {
+  locale = DEFAULT_LOCALE,
+  alternate,
+  title,
+  fullTitle,
+  description,
+  forceTheme,
+  jsonLd,
+} = Astro.props;
 const { profile } = PROFILE_CONTENT[locale];
 
 const siteTitle = `${AUTHOR.name} · ${profile.role}`;
-const pageTitle = title ? `${title} · ${AUTHOR.name}` : siteTitle;
+const pageTitle = fullTitle ?? (title ? `${title} · ${AUTHOR.name}` : siteTitle);
 ---
 
 <!doctype html>
@@ -32,7 +42,7 @@ const pageTitle = title ? `${title} · ${AUTHOR.name}` : siteTitle;
       defaultLocale={DEFAULT_LOCALE}
       alternate={alternate}
       title={pageTitle}
-      description={profile.description}
+      description={description ?? profile.description}
       siteName={AUTHOR.name}
       ogType={OG_TYPE.profile}
       forceTheme={forceTheme}
