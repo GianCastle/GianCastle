@@ -17,6 +17,11 @@ export type Page = (typeof PAGE)[keyof typeof PAGE];
 
 export const LLMS_PATH = '/llms.txt';
 
+export const SOCIAL_CARD_PATH: Record<Locale, string> = {
+  [LOCALE.en]: '/social-en.png',
+  [LOCALE.es]: '/social-es.png',
+};
+
 export const CV_PUBLISHED = false;
 
 export const CV_PDF_PATH: Record<Locale, string> = {

@@ -7,7 +7,7 @@ import { AUTHOR } from '@giancastle/ui/sites';
 import type { Theme } from '@giancastle/ui/theme';
 import { PROFILE_CONTENT } from '@/features/profile/profile.content';
 import { DEFAULT_LOCALE } from '@/i18n';
-import { LLMS_PATH } from '@/routes';
+import { LLMS_PATH, SOCIAL_CARD_PATH } from '@/routes';
 
 interface Props {
   locale?: Locale;
@@ -45,6 +45,7 @@ const pageTitle = fullTitle ?? (title ? `${title} · ${AUTHOR.name}` : siteTitle
       description={description ?? profile.description}
       siteName={AUTHOR.name}
       ogType={OG_TYPE.profile}
+      cardPath={SOCIAL_CARD_PATH[locale]}
       forceTheme={forceTheme}
       jsonLd={jsonLd}
     >

@@ -15,6 +15,7 @@ interface Props {
   siteName: string;
   ogType?: OgType;
   image?: URL;
+  cardPath?: string;
   forceTheme?: Theme;
   jsonLd?: Record<string, unknown>;
 }
@@ -29,11 +30,12 @@ const {
   siteName,
   ogType = OG_TYPE.website,
   image,
+  cardPath = OG_IMAGE.path,
   forceTheme,
   jsonLd,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const socialImage = image ?? new URL(OG_IMAGE.path, Astro.site);
+const socialImage = image ?? new URL(cardPath, Astro.site);
 ---
 
 <meta charset="utf-8" />
