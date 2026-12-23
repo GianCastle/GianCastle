@@ -1,7 +1,7 @@
 import { LOCALE, type Locale } from '@giancastle/ui/locale';
 
 type PostsCopy = {
-  latest: string;
+  more: string;
   taggedWith: string;
   backHome: string;
   translatedNote: string;
@@ -17,7 +17,7 @@ type PostsCopy = {
 
 export const POSTS_COPY: Record<Locale, PostsCopy> = {
   [LOCALE.es]: {
-    latest: 'Últimas entradas',
+    more: 'Más entradas',
     taggedWith: 'Entradas en',
     backHome: 'Todas las entradas',
     translatedNote: 'Traducido del inglés.',
@@ -31,7 +31,7 @@ export const POSTS_COPY: Record<Locale, PostsCopy> = {
     readingTime: minutes => `${minutes} min de lectura`,
   },
   [LOCALE.en]: {
-    latest: 'Latest posts',
+    more: 'More posts',
     taggedWith: 'Posts in',
     backHome: 'All posts',
     translatedNote: 'Translated from Spanish.',

@@ -1,5 +1,5 @@
 ---
-import type { DecalColor } from '../decals';
+import { splitHighlights, type Highlight } from '../highlights';
 import HeroFigures from './HeroFigures.astro';
 import Logo from './Logo.astro';
 import PatternStrip from './PatternStrip.astro';
@@ -8,23 +8,12 @@ interface Props {
   heading: string;
   role: string;
   tagline: string;
-  highlights?: readonly { text: string; color: DecalColor }[];
+  highlights?: readonly Highlight[];
   href?: string;
 }
 
 const { heading, role, tagline, highlights = [], href = '#top' } = Astro.props;
-
-type Part = { text: string; color?: DecalColor };
-
-const parts = highlights.reduce<Part[]>(
-  (acc, highlight) =>
-    acc.flatMap(part => {
-      if (part.color || !part.text.includes(highlight.text)) return [part];
-      const [before, after] = part.text.split(highlight.text);
-      return [{ text: before ?? '' }, highlight, { text: after ?? '' }];
-    }),
-  [{ text: tagline }],
-);
+const parts = splitHighlights(tagline, highlights);
 ---
 
 <header class="quiet">

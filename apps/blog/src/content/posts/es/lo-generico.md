@@ -4,6 +4,9 @@ date: 2026-12-22 12:00:00
 category: essays
 draft: false
 image: ../img/generico-cover.png
+quote:
+  text: 'Queremos que haya alguien del otro lado. Siempre lo hemos querido.'
+  highlight: alguien
 ---
 
 Es probable que te haya pasado esta misma semana. Abres Instagram para matar cinco minutos, te sale un reel, después otro, después otro más, y cuando sueltas el teléfono te das cuenta de que no te acuerdas de ninguno; ni de qué decían ni mucho menos de quién los subió. Todos arrancaban con una frase cortica para agarrarte, todos traían de fondo esa musiquita que busca engancharte antes de que el dedo siga de largo y todos cerraban pidiéndote que comentaras. Y lo peor (porque siempre hay un peor) es que a dos o tres les diste like.

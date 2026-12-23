@@ -1,0 +1,191 @@
+---
+import Logo from '@giancastle/ui/components/Logo.astro';
+import PatternStrip from '@giancastle/ui/components/PatternStrip.astro';
+import Pill from '@giancastle/ui/components/Pill.astro';
+import { DECAL_COLOR } from '@giancastle/ui/decals';
+import { splitHighlights } from '@giancastle/ui/highlights';
+import { Image } from 'astro:assets';
+import { routesFor } from '@/routes';
+import { SITE_COPY } from '@/site.labels';
+import { formatDate } from '../posts.format';
+import type { Post } from '../posts.query';
+
+interface Props {
+  post: Post;
+}
+
+const { post } = Astro.props;
+const { locale } = post;
+const site = SITE_COPY[locale];
+const routes = routesFor(locale);
+const { quote } = post.data;
+
+const parts = quote
+  ? splitHighlights(
+      quote.text,
+      quote.highlight ? [{ text: quote.highlight, color: DECAL_COLOR.orange }] : [],
+    )
+  : splitHighlights(site.statement, site.statementHighlights);
+---
+
+<header class="hero">
+  <div class="inner">
+    <div class="bar">
+      <Logo href={routes.home} gateId="hero-gate" />
+      <slot name="corner" />
+    </div>
+    <div class="stage">
+      <div class="lead">
+        <h1 class="sr-only">{`${site.lockupLead} ${site.title}`}</h1>
+        <p class="serif-line line">
+          {parts.map(part =>
+            part.color ? (
+              <span class="hit" data-decal={part.color}>
+                {part.text}
+              </span>
+            ) : (
+              part.text
+            ),
+          )}
+        </p>
+        <div class="actions">
+          <Pill href={post.href}>{site.heroRead}</Pill>
+          <a href={routes.rss}>{site.navRss}</a>
+        </div>
+      </div>
+      <a class="latest" href={post.href}>
+        <Image
+          src={post.data.image}
+          alt=""
+          width={840}
+          height={420}
+          loading="eager"
+          class="cover"
+        />
+        <span class="text">
+          <span class="title">{post.data.title}</span>
+          <span class="label meta">
+            {site.heroLatest}
+            <span aria-hidden="true"> · </span>
+            <time datetime={post.data.date.toISOString()}>
+              {formatDate(post.data.date, locale)}
+            </time>
+          </span>
+        </span>
+      </a>
+    </div>
+  </div>
+  <PatternStrip />
+</header>
+
+<style>
+  .hero {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+
+  .inner {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: clamp(1rem, 3vh, 1.75rem) var(--gutter) clamp(1.25rem, 4vh, 2.5rem);
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .stage {
+    display: grid;
+    flex: 1;
+    grid-template-columns: minmax(0, 1fr) minmax(16rem, 26rem);
+    align-items: center;
+    gap: clamp(2rem, 6vw, 6rem);
+    padding-block: 2rem;
+  }
+
+  .lead {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+
+  .line {
+    margin: 0;
+    font-size: clamp(2.5rem, 5.6vw, 5rem);
+    line-height: 1.04;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  .hit {
+    color: var(--decal-tint);
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.75rem;
+    font-size: 1.15rem;
+  }
+
+  .latest {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid var(--line);
+    background: var(--raise);
+    color: var(--fg);
+    text-decoration: none;
+  }
+
+  .latest:hover {
+    border-color: var(--accent);
+  }
+
+  .cover {
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+  }
+
+  .text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.35rem 1.6rem 1.5rem;
+  }
+
+  .title {
+    font-family: var(--font-sans);
+    font-weight: 800;
+    font-size: clamp(1.6rem, 2.4vw, 2.25rem);
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+
+  .meta {
+    color: var(--muted);
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 860px) {
+    .stage {
+      grid-template-columns: minmax(0, 1fr);
+      align-content: center;
+      gap: 2rem;
+    }
+  }
+</style>

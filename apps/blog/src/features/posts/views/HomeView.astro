@@ -1,17 +1,12 @@
 ---
-import ActionRow from '@giancastle/ui/components/ActionRow.astro';
 import Band from '@giancastle/ui/components/Band.astro';
 import Controls from '@giancastle/ui/components/Controls.astro';
 import Kicker from '@giancastle/ui/components/Kicker.astro';
-import Pill from '@giancastle/ui/components/Pill.astro';
-import QuietHero from '@giancastle/ui/components/QuietHero.astro';
 import { equivalentPage, otherLocale, type Locale } from '@giancastle/ui/locale';
-import { plateSiteLinks } from '@giancastle/ui/site-plate';
-import { SITE } from '@giancastle/ui/sites';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { routesFor } from '@/routes';
+import BlogHero from '../components/BlogHero.astro';
 import PostGrid from '../components/PostGrid.astro';
-import { SITE_COPY } from '@/site.labels';
 import { POSTS_COPY } from '../posts.labels';
 import { getPublishedPosts } from '../posts.query';
 
@@ -22,35 +17,21 @@ interface Props {
 }
 
 const { locale } = Astro.props;
-const site = SITE_COPY[locale];
 const copy = POSTS_COPY[locale];
-const routes = routesFor(locale);
 const alternate = equivalentPage(otherLocale(locale), routesFor(otherLocale(locale)).home);
-const posts = await getPublishedPosts(locale);
-const siteLinks = plateSiteLinks(SITE.blog, locale);
+const [latest, ...posts] = await getPublishedPosts(locale);
 ---
 
 <BaseLayout locale={locale} alternate={alternate} masthead={false}>
-  <QuietHero
-    heading={`${site.lockupLead} ${site.title}`}
-    role={site.heroRole}
-    tagline={site.statement}
-    highlights={site.statementHighlights}
-    href={routes.home}
-  >
-    <Controls slot="corner" locale={locale} alternate={alternate} />
-    <ActionRow slot="actions">
-      <a href={routes.rss}>{site.navRss}</a>
-      {siteLinks.map(link => (
-        <a href={link.href}>{link.label}</a>
-      ))}
-      <Pill href={`#${POSTS_ID}`}>{copy.readPosts}</Pill>
-    </ActionRow>
-  </QuietHero>
-  <Band id={POSTS_ID} size="compact" label={copy.latest}>
-    <Kicker as="h2">{copy.latest}</Kicker>
+  {latest && (
+    <BlogHero post={latest}>
+      <Controls slot="corner" locale={locale} alternate={alternate} />
+    </BlogHero>
+  )}
+  <Band id={POSTS_ID} size="compact" label={copy.more}>
+    <Kicker as="h2">{copy.more}</Kicker>
     <div class="mt-8">
-      <PostGrid posts={posts} featureFirst />
+      <PostGrid posts={posts} />
     </div>
   </Band>
 </BaseLayout>
