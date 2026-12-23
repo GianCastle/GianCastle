@@ -1,6 +1,5 @@
 ---
 import Masthead from '@giancastle/ui/components/Masthead.astro';
-import { AUTHOR } from '@giancastle/ui/sites';
 import { ENTRY_ANCHOR } from '@/routes';
 
 const anchor = `#${ENTRY_ANCHOR.demo}`;
@@ -10,4 +9,4 @@ const links = [
 ];
 ---
 
-<Masthead wordmark={AUTHOR.handle} eyebrow="The blog of" href={anchor} links={links} />
+<Masthead eyebrow="The blog of" href={anchor} links={links} />

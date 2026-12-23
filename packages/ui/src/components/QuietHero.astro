@@ -1,19 +1,18 @@
 ---
-import CastleMark from '@giancastle/ui/components/CastleMark.astro';
-import PatternStrip from '@giancastle/ui/components/PatternStrip.astro';
-import type { DecalColor } from '@giancastle/ui/decals';
-import { AUTHOR } from '@giancastle/ui/sites';
+import type { DecalColor } from '../decals';
 import HeroFigures from './HeroFigures.astro';
+import Logo from './Logo.astro';
+import PatternStrip from './PatternStrip.astro';
 
 interface Props {
   heading: string;
   role: string;
   tagline: string;
   highlights?: readonly { text: string; color: DecalColor }[];
+  href?: string;
 }
 
-const { heading, role, tagline, highlights = [] } = Astro.props;
-const wordmark = AUTHOR.brand.toLowerCase();
+const { heading, role, tagline, highlights = [], href = '#top' } = Astro.props;
 
 type Part = { text: string; color?: DecalColor };
 
@@ -31,12 +30,7 @@ const parts = highlights.reduce<Part[]>(
 <header class="quiet">
   <div class="inner">
     <div class="bar">
-      <a class="logo" href="#top" aria-label={AUTHOR.brand}>
-        <span class="name">{wordmark}</span>
-        <span class="rook">
-          <CastleMark id="quiet-gate" />
-        </span>
-      </a>
+      <Logo href={href} gateId="quiet-gate" />
       <slot name="corner" />
     </div>
     <div class="stage">
@@ -83,24 +77,6 @@ const parts = highlights.reduce<Part[]>(
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-  }
-
-  .logo {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 0.14em;
-    font-family: var(--font-sans);
-    font-weight: 800;
-    font-size: clamp(1.5rem, 2.4vw, 2.1rem);
-    letter-spacing: -0.04em;
-    color: var(--fg);
-    text-decoration: none;
-  }
-
-  .rook {
-    display: inline-flex;
-    width: 0.62em;
-    color: var(--orange);
   }
 
   .stage {

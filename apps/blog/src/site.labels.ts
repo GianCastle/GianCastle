@@ -1,9 +1,12 @@
+import { DECAL_COLOR, type DecalColor } from '@giancastle/ui/decals';
 import { LOCALE, type Locale } from '@giancastle/ui/locale';
 
 type SiteCopy = {
   title: string;
   description: string;
   statement: string;
+  statementHighlights: readonly { text: string; color: DecalColor }[];
+  heroRole: string;
   navBlog: string;
   navRss: string;
   skipToContent: string;
@@ -19,6 +22,11 @@ export const SITE_COPY: Record<Locale, SiteCopy> = {
     title: 'GianCastle',
     description: 'El blog personal de Gian. Un simple hábito, un profundo desahogo.',
     statement: 'Un simple hábito, un profundo desahogo.',
+    statementHighlights: [
+      { text: 'simple hábito', color: DECAL_COLOR.orange },
+      { text: 'profundo desahogo', color: DECAL_COLOR.teal },
+    ],
+    heroRole: 'El blog personal de Gian',
     navBlog: 'Blog',
     navRss: 'RSS',
     skipToContent: 'Saltar al contenido',
@@ -32,6 +40,11 @@ export const SITE_COPY: Record<Locale, SiteCopy> = {
     title: 'GianCastle',
     description: 'Gian’s personal blog. A simple habit, a deep release.',
     statement: 'A simple habit, a deep release.',
+    statementHighlights: [
+      { text: 'simple habit', color: DECAL_COLOR.orange },
+      { text: 'deep release', color: DECAL_COLOR.teal },
+    ],
+    heroRole: 'Gian’s personal blog',
     navBlog: 'Blog',
     navRss: 'RSS',
     skipToContent: 'Skip to content',

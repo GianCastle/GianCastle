@@ -15,7 +15,7 @@ import {
   type LocaleAlternate,
 } from '@giancastle/ui/locale';
 import { OG_TYPE, type OgType } from '@giancastle/ui/site-head';
-import { AUTHOR, SITE } from '@giancastle/ui/sites';
+import { SITE } from '@giancastle/ui/sites';
 import { SITE_COPY } from '@/site.labels';
 import { DEFAULT_LOCALE } from '@/i18n';
 import { routesFor } from '@/routes';
@@ -75,7 +75,6 @@ const navLinks = [
     </a>
     {masthead && (
       <Masthead
-        wordmark={AUTHOR.handle}
         eyebrow={copy.lockupLead}
         href={routes.home}
         links={navLinks}
