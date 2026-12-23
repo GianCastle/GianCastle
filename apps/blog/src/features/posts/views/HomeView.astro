@@ -4,10 +4,10 @@ import Band from '@giancastle/ui/components/Band.astro';
 import Controls from '@giancastle/ui/components/Controls.astro';
 import Kicker from '@giancastle/ui/components/Kicker.astro';
 import Pill from '@giancastle/ui/components/Pill.astro';
-import Poster from '@giancastle/ui/components/Poster.astro';
+import QuietHero from '@giancastle/ui/components/QuietHero.astro';
 import { equivalentPage, otherLocale, type Locale } from '@giancastle/ui/locale';
 import { plateSiteLinks } from '@giancastle/ui/site-plate';
-import { AUTHOR, SITE } from '@giancastle/ui/sites';
+import { SITE } from '@giancastle/ui/sites';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { routesFor } from '@/routes';
 import PostGrid from '../components/PostGrid.astro';
@@ -31,13 +31,14 @@ const siteLinks = plateSiteLinks(SITE.blog, locale);
 ---
 
 <BaseLayout locale={locale} alternate={alternate} masthead={false}>
-  <Poster
-    lines={AUTHOR.wordmarkLines}
-    eyebrow={site.lockupLead}
+  <QuietHero
     heading={`${site.lockupLead} ${site.title}`}
+    role={site.heroRole}
+    tagline={site.statement}
+    highlights={site.statementHighlights}
+    href={routes.home}
   >
     <Controls slot="corner" locale={locale} alternate={alternate} />
-    <Fragment slot="tagline">{site.statement}</Fragment>
     <ActionRow slot="actions">
       <a href={routes.rss}>{site.navRss}</a>
       {siteLinks.map(link => (
@@ -45,7 +46,7 @@ const siteLinks = plateSiteLinks(SITE.blog, locale);
       ))}
       <Pill href={`#${POSTS_ID}`}>{copy.readPosts}</Pill>
     </ActionRow>
-  </Poster>
+  </QuietHero>
   <Band id={POSTS_ID} size="compact" label={copy.latest}>
     <Kicker as="h2">{copy.latest}</Kicker>
     <div class="mt-8">

@@ -3,14 +3,14 @@ import Band from '@giancastle/ui/components/Band.astro';
 import Heavy from '@giancastle/ui/components/Heavy.astro';
 import Kicker from '@giancastle/ui/components/Kicker.astro';
 import Masthead from '@giancastle/ui/components/Masthead.astro';
-import { AUTHOR, SITES } from '@giancastle/ui/sites';
+import { SITES } from '@giancastle/ui/sites';
 import { LinkButton, TextLink } from '@gco.c/foil';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { PAGE } from '@/routes';
 ---
 
 <BaseLayout title="Wrong turn">
-  <Masthead wordmark={AUTHOR.handle} href={PAGE.home} />
+  <Masthead href={PAGE.home} />
   <Band as="main">
     <Kicker>404</Kicker>
     <div class="mb-10 mt-6">

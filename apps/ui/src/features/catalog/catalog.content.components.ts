@@ -153,12 +153,12 @@ export const COMPONENT_DOCS: Record<ComponentId, EntryDoc> = {
   },
   [COMPONENT.masthead]: {
     title: 'Masthead',
-    lede: 'The wordmark at reading size, with the navigation beside it.',
+    lede: 'The logo at reading size, with the navigation beside it.',
     source: 'components/Masthead.astro',
     notes: [
       {
         heading: 'Why it exists',
-        body: 'Inner pages need the brand and a way around without the weight of the poster. The wordmark keeps the two tone split and the tilt, at a size that fits in a header.',
+        body: 'Inner pages need the brand and a way around without the weight of the poster. It carries the same lowercase logo and castle as the homepage, at a size that fits in a header.',
       },
       {
         heading: 'Language aware',

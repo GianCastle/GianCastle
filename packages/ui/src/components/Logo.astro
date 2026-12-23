@@ -1,0 +1,40 @@
+---
+import { AUTHOR } from '../sites';
+import CastleMark from './CastleMark.astro';
+
+interface Props {
+  href: string;
+  gateId?: string;
+}
+
+const { href, gateId } = Astro.props;
+const wordmark = AUTHOR.brand.toLowerCase();
+---
+
+<a class="logo" href={href} aria-label={AUTHOR.brand} data-castle-host>
+  <span class="name">{wordmark}</span>
+  <span class="rook">
+    <CastleMark id={gateId} />
+  </span>
+</a>
+
+<style>
+  .logo {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.14em;
+    font-family: var(--font-sans);
+    font-weight: 800;
+    font-size: var(--logo-size, clamp(1.5rem, 2.4vw, 2.1rem));
+    letter-spacing: -0.04em;
+    line-height: 1;
+    color: var(--fg);
+    text-decoration: none;
+  }
+
+  .rook {
+    display: inline-flex;
+    width: 0.62em;
+    color: var(--orange);
+  }
+</style>
