@@ -50,4 +50,12 @@ collections:
       - { name: draft, label: Borrador, widget: boolean, default: false, i18n: duplicate }
       - { name: translated, label: Es una traducción, widget: boolean, default: false, i18n: true }
       - { name: image, label: Portada, widget: image, i18n: duplicate }
+      - name: quote
+        label: Cita para la portada
+        widget: object
+        required: false
+        i18n: true
+        fields:
+          - { name: text, label: Cita, widget: string }
+          - { name: highlight, label: Palabra resaltada, widget: string, required: false }
       - { name: body, label: Contenido, widget: markdown, i18n: true }

@@ -16,6 +16,10 @@ const posts = defineCollection({
         draft: z.boolean().default(false),
         translated: z.boolean().default(false),
         image: image(),
+        quote: z
+          .object({ text: z.string().min(1), highlight: z.string().min(1).optional() })
+          .strict()
+          .optional(),
       })
       .strict(),
 });
