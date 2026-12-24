@@ -99,9 +99,17 @@ Yo creía que tenía un problema de peso, y lo que tenía era un problema de ate
 
 Estuve años buscando el deporte que me salvara, probándolos uno por uno, como quien cambia de carro creyendo que el problema es el carro. Y no. Uno se muda, cambia de trabajo, cambia de deporte, y a todos lados llega con uno mismo. El cuerpo nada más lleva la cuenta. Todo lo que yo no quería mirar, él lo fue guardando, libra por libra, con una paciencia que yo no tenía.
 
-Y fíjate que lo que me sacó de ahí no fue odiarme. La vergüenza de las escaleras me despertó, sí, pero la vergüenza sola no carga a nadie ocho meses. Lo que me cargó fue una promesa, o sea alguien a quien yo quería llegarle completo. Creo que uno no cambia cuando se cansa de sí mismo, uno cambia cuando por fin tiene para quién.
+Y fíjate que lo que me sacó de ahí no fue odiarme. La vergüenza de las escaleras me despertó, sí, pero la vergüenza sola no carga a nadie ocho meses. Lo que me cargó fue una promesa, o sea alguien a quien yo quería llegarle completo. Creo que uno no cambia cuando se cansa de sí mismo, uno cambia cuando por fin tiene para quién… o para qué. ¿Cuántas veces no has comenzado algo fundamental en tu vida porque te dejó tu ex?
 
-Así que busca tus escaleras, que todos tenemos unas. Y cuando te dejen sin aire a los dos minutos, que te dé vergüenza… pero de la buena, de la que no te hunde, de la que te hace decir ta' bueno.
+Te dejo la moraleja, que me costó 88 libras aprenderla.
+
+Yo siempre fui un poco extremista. Mis consejos eran en blanco o en negro, o lo haces completo o mejor ni empieces, y los grises nunca los matizaba. Así mismo vivía. O estaba en dieta estricta o estaba pidiendo comida todos los días, sin nada en el medio.
+
+Esta vez ninguno de los dos extremos me sirvió. Lo único que me ayudó fue un punto medio. Comer bien sin prohibirme nada, entrenar sin matarme, y si un día fallaba, seguir al otro día como si nada.
+
+Y ese punto medio se lo debo a mi hija, que hoy es el sol mío. A ella no le sirve un papá que aguante tres meses perfectos y después se caiga. Le sirve uno que dure.
+
+Así que busca tus escaleras, que todos tenemos unas. Y si te dejan sin aire a los dos minutos, tranquilo, que a mí también me dejaron. Ese día no es el final de nada, es el día uno. Si pude yo, que me bajaba un Baconator después del almuerzo, tú puedes. Di ta' bueno y arranca, que no tienes que hacerlo perfecto… solo tienes que seguir.
 
 ***Las libras se van. Lo que se queda es el que fuiste capaz de ser para bajarlas.***
 

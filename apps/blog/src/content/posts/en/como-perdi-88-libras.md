@@ -100,9 +100,17 @@ I thought I had a weight problem, and what I had was an attention problem. I ate
 
 I spent years looking for the sport that would save me, trying them one by one, like someone who keeps changing cars thinking the car is the problem. And no. You move, you change jobs, you change sports, and everywhere you go you arrive with yourself. The body just keeps the count. Everything I didn't want to look at, it kept storing, pound by pound, with a patience I didn't have.
 
-And notice that what got me out of there wasn't hating myself. The shame of the stairs woke me up, yes, but shame alone doesn't carry anybody for eight months. What carried me was a promise, meaning someone I wanted to show up whole for. I think you don't change when you get tired of yourself, you change when you finally have someone to do it for.
+And notice that what got me out of there wasn't hating myself. The shame of the stairs woke me up, yes, but shame alone doesn't carry anybody for eight months. What carried me was a promise, meaning someone I wanted to show up whole for. I think you don't change when you get tired of yourself, you change when you finally have someone to do it for… or something. How many times have you started something fundamental in your life because your ex left you?
 
-So go find your stairs, we all have some. And when they leave you out of breath in two minutes, let it embarrass you… but the good kind, the kind that doesn't sink you, the kind that makes you say alright, that's enough.
+Here's the moral, which cost me 88 pounds to learn.
+
+I was always a bit of an extremist. My advice came in black or white, either you do it all the way or you don't even start, and I never made room for the grays. I lived the same way. I was either on a strict diet or ordering food every day, with nothing in between.
+
+This time neither extreme worked for me. The only thing that helped was a middle ground. Eating well without forbidding myself anything, training without killing myself, and if I slipped one day, carrying on the next day as if nothing had happened.
+
+And I owe that middle ground to my daughter, who is my sunshine today. She has no use for a dad who holds out for three perfect months and then falls apart. She needs one who lasts.
+
+So go find your stairs, we all have some. And if they leave you out of breath in two minutes, relax, they did the same to me. That day isn't the end of anything, it's day one. If I could do it, the guy who put away a Baconator after lunch, so can you. Say alright, that's enough and get going, because you don't have to do it perfectly… you just have to keep going.
 
 ***The pounds leave. What stays is the person you were able to be in order to lose them.***
 
