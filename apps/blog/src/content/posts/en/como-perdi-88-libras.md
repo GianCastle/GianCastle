@@ -54,6 +54,10 @@ A completely unsustainable situation, calorically speaking.
 
 And add to that where I was coming from. I come from a bodybuilding discipline, where carbs and I were never really friends, so I had no idea how to get along with them. It took me forever to find a balance. That was my underlying problem, terrible calorie counting.
 
+And add to that the fact that, coming from being a big guy, my mouth was just as big when it came to food. I remember when I worked in an office. I could eat a plate of delivery food, then tag along with the guys while they ate and end up at Wendy's putting away a Baconator, and for dessert open a box of Vitalísimo and put that away too… and still not gain even ten grams.
+
+That appetite stayed with me. The metabolism from back then did not.
+
 And believe me, I tried to count them. My own school gave me a nutrition coach and I tried it many times, but opening another app, logging what I was supposed to eat according to the plan and everything else became one more chore that I kept putting off, simply because it wasn't among my priorities for the day.
 
 ## What I did this time
