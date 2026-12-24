@@ -51,11 +51,9 @@ El ciclista depende del azúcar, y el azúcar es densa en calorías. Sales con d
 
 Una situación totalmente insostenible, calóricamente hablando.
 
-Y a eso súmale de dónde venía yo. Vengo de una disciplina de culturista, donde los carbohidratos y yo nunca fuimos muy amigos, así que no tenía ni idea de cómo llevarme con ellos. Me costó muchísimo encontrar un balance. Mi problema de fondo era ese, un pésimo conteo de calorías.
+Y a eso súmale de dónde venía yo. Vengo de una disciplina de culturista, donde los carbohidratos y yo nunca fuimos muy amigos, y donde ser grande venía con una boca igual de grande si de comida se trataba. Me acuerdo de cuando trabajaba en oficina. Yo sabía comerme un plato de comida a domicilio, después acompañar a los muchachos a comer y terminar en Wendy's bajándome un Baconator, y de postre abrir una caja de Vitalísimo y bajármela también… y aun así no subir ni diez gramos.
 
-Y súmale también que, viniendo de ser grande, la boca la tenía igual de grande si de comida se trataba. Me acuerdo de cuando trabajaba en oficina. Yo sabía comerme un plato de comida a domicilio, después acompañar a los muchachos a comer y terminar en Wendy's bajándome un Baconator, y de postre abrir una caja de Vitalísimo y bajármela también… y aun así no subir ni diez gramos.
-
-Ese apetito se quedó conmigo. El metabolismo de aquel entonces, no.
+Ese apetito se quedó conmigo. El metabolismo de aquel entonces, no. Así que llegué a la bici sin tener ni idea de cómo llevarme con los carbohidratos, y me costó muchísimo encontrar un balance. Mi problema de fondo era ese, un pésimo conteo de calorías.
 
 Y mira que intenté contarlas. Mi misma escuela me brindaba un coach de alimentación y lo probé muchas veces, pero abrir otra app, anotar lo que me tocaba comer según el plan y todo lo demás se volvió una tarea más que yo postergaba, sencillamente porque no estaba entre mis prioridades del día.
 
