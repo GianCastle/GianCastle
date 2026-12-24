@@ -45,6 +45,8 @@ Aquí es donde tú esperas que te diga que empecé a rodar y las libras se fuero
 
 ¿Cómo se engorda uno haciendo tanto ejercicio? Te lo explico con una rodada cualquiera.
 
+![Una ilustración estilo cómic donde voy muy serio en la bici mientras de los bolsillos se me salen chocolates, geles y jugos, los bidones rebosan de sirope, otros ciclistas toman jugos en una parada y un plato enorme de desayuno espera en la meta](../img/peso-azucar.jpg)
+
 El ciclista depende del azúcar, y el azúcar es densa en calorías. Sales con dos bidones llenos de azúcar para la rodada. Llegas a una estación y te comes un chocolate o cualquier otra cosa, sin la menor idea de cuántas calorías tiene. Regresas con los termos todavía llenos de la bomba, te paras en el KM0 a hablar con los muchachos y te bebes tres o cuatro jugos por el calor. Y cuando llegas a casa todavía te queda espacio para el desayuno y para el almuerzo.
 
 Una situación totalmente insostenible, calóricamente hablando.

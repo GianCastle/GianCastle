@@ -46,6 +46,8 @@ This is where you expect me to say I started riding and the pounds left on their
 
 How do you get fat doing that much exercise? Let me explain it with any ordinary ride.
 
+![A comic style illustration where I ride looking very serious while chocolate bars, gels and juice boxes spill out of my pockets, the bottles overflow with syrup, other cyclists drink juice at a stop and a huge plate of breakfast waits at the finish line](../img/peso-azucar.jpg)
+
 A cyclist depends on sugar, and sugar is dense in calories. You head out with two bottles full of sugar for the ride. You get to a stop and eat a chocolate bar or whatever else, without the slightest idea how many calories it has. You come back with the bottles still full of the mix, you stop at KM0 to talk with the guys and you drink three or four juices because of the heat. And when you get home you still have room for breakfast and for lunch.
 
 A completely unsustainable situation, calorically speaking.
